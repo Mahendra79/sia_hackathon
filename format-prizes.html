@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Format &amp; Prizes — APEX QUANTUM 2027</title>
+  <meta name="description" content="Two focused rounds, ten finalist seats at Medha Towers, and ₹22,000 in cash prizes at APEX QUANTUM 2027.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="bg-void text-text font-body antialiased selection:bg-gold selection:text-void">
+  <div class="quantum-grain" aria-hidden="true"></div>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- SHARED FLOATING HEADER -->
+    <header id="site-header" data-always-floating="true" class="fixed top-0 inset-x-0 z-50 is-floating">
+      <div id="header-inner" class="max-w-[1200px] mx-auto px-page-margin h-[70px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="flex items-center gap-sm rounded-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" aria-label="APEX QUANTUM 2027 home">
+          <img src="/assets/sia-logo.png" alt="SIA Software Innovations" class="h-10 w-auto object-contain mix-blend-screen">
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-xl" aria-label="Main navigation">
+          <a href="index.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Home</a>
+          <a href="format-prizes.html" class="nav-link is-current font-label text-label-md">Format &amp; Prizes</a>
+          <a href="guidelines.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Guidelines</a>
+        </nav>
+
+        <div class="flex items-center gap-md">
+          <a href="register.html" data-magnetic="0.16" class="quantum-btn hidden sm:inline-flex items-center justify-center bg-gold text-void font-label text-label-md px-lg py-3 rounded-btn hover:bg-text">
+            <span>Register team</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 bg-surface/85 text-text border border-text/15 rounded-btn">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="lg:hidden max-w-[1200px] mx-auto mt-2 bg-surface/95 backdrop-blur-xl border border-text/15 rounded-panel px-page-margin py-lg shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
+        <nav class="flex flex-col gap-sm" aria-label="Mobile navigation">
+          <a href="index.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Home</a>
+          <a href="format-prizes.html" class="font-label text-label-lg text-gold py-3 border-b border-text/10">Format &amp; Prizes</a>
+          <a href="guidelines.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Guidelines</a>
+          <a href="register.html" class="quantum-btn mt-3 inline-flex items-center justify-center bg-gold text-void font-label text-label-lg px-lg py-3.5 rounded-btn"><span>Register team</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO WITH ORBITAL NODES & INTERACTIVE QUANTUM CANVAS -->
+      <section class="relative bg-void pt-36 pb-20 lg:pt-44 lg:pb-24 overflow-hidden border-b border-text/10">
+        <canvas id="hero-quantum-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-65" aria-hidden="true"></canvas>
+        <div class="max-w-[1320px] mx-auto px-page-margin relative z-10">
+          <div class="relative py-6">
+            <!-- Floating Orbital Nodes (Visible on Mobile, Tablet & Desktop) -->
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 mb-8 lg:mb-0 lg:block pointer-events-none">
+              <div class="orbit-node relative lg:absolute lg:-top-6 lg:left-8 w-16 h-16 sm:w-20 sm:h-20 lg:w-28 lg:h-28 rounded-full overflow-hidden border-2 border-qubit/40 shadow-[0_0_40px_rgba(110,139,255,0.25)]">
+                <img src="/assets/quantum-processor.jpg" alt="Superconducting quantum processor macro" class="w-full h-full object-cover">
+              </div>
+              <div class="orbit-node-delay relative lg:absolute lg:-top-2 lg:right-10 w-16 h-16 sm:w-20 sm:h-20 lg:w-32 lg:h-32 rounded-full overflow-hidden border-2 border-gold/50 shadow-[0_0_45px_rgba(226,168,87,0.28)]">
+                <img src="/assets/cryostat-trophy.png" alt="Golden quantum cryostat" class="w-full h-full object-cover">
+              </div>
+              <div class="orbit-node-delay relative lg:absolute lg:bottom-0 lg:left-16 w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full overflow-hidden border border-text/20 shadow-[0_0_32px_rgba(110,139,255,0.18)]">
+                <img src="/assets/night-sprint.jpg" alt="Engineers during the night sprint" class="w-full h-full object-cover">
+              </div>
+              <div class="orbit-node relative lg:absolute lg:bottom-2 lg:right-16 w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full bg-surface border border-qubit/40 flex items-center justify-center shadow-[0_0_32px_rgba(110,139,255,0.25)]">
+                <span class="font-display text-[14px] sm:text-[18px] lg:text-headline-md text-qubit tabular-nums">₹22K</span>
+              </div>
+            </div>
+
+            <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-lg relative z-10">
+              <h1 data-fx="hero-title" data-fx-delay="80" data-fx-step="70" class="font-display text-[34px] leading-[1.08] sm:text-[56px] lg:text-display-xl text-text">
+                24 hours to build. <span class="gold-shimmer">₹22,000</span> to win.
+              </h1>
+              <p data-fx="hero-fade" data-fx-delay="360" class="font-body text-body-lg text-silver max-w-2xl">
+                From an electric 24-hour Round 1 sprint to the 8-hour Top 10 Grand Finale at SIA Software Innovations, Medha Towers.
+              </p>
+              <div data-fx="hero-fade" data-fx-delay="450" class="flex flex-wrap items-center justify-center gap-md pt-sm">
+                <a href="register.html" data-magnetic="0.18" class="quantum-btn inline-flex items-center justify-center bg-gold text-void font-label text-label-lg px-xl py-4 rounded-btn hover:bg-text shadow-[0_12px_32px_rgba(226,168,87,0.25)]">
+                  <span>Register team →</span>
+                </a>
+                <a href="#agenda-section" data-magnetic="0.12" class="quantum-btn inline-flex items-center justify-center bg-surface/90 backdrop-blur-md text-text border border-text/15 font-label text-label-lg px-xl py-4 rounded-btn hover:border-gold">
+                  <span>Explore agenda</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-20 pt-xl border-t border-text/10 grid grid-cols-2 md:grid-cols-4 gap-lg text-center reveal-card">
+            <div class="flex flex-col gap-xs">
+              <span class="font-headline text-headline-md text-text tabular-nums">23 Jan · 5 PM</span>
+              <span class="font-body text-body-sm text-silver">Round 1 kickoff (IST)</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <span class="font-headline text-headline-md text-qubit tabular-nums">Top 10</span>
+              <span class="font-body text-body-sm text-silver">Finalist squads shortlisted</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <span class="font-headline text-headline-md text-text tabular-nums">2 Feb · 8 Hours</span>
+              <span class="font-body text-body-sm text-silver">Medha Towers finale</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <span data-count-to="22000" data-count-prefix="₹" class="font-headline text-headline-md text-gold tabular-nums">₹22,000</span>
+              <span class="font-body text-body-sm text-silver">Cash pool + certificates</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. COLLAGE: WHERE QUANTUM IDEAS ARE BUILT -->
+      <section class="bg-void py-24 lg:py-32 border-b border-text/10 overflow-hidden">
+        <div class="max-w-[1320px] mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-center">
+            <div class="lg:col-span-4 flex flex-col gap-lg reveal-card">
+              <img src="/assets/quantum-whiteboard.jpg" alt="Quantum circuit diagrams etched on glass" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel hover:-translate-y-1 transition-transform duration-300">
+              <img src="/assets/night-sprint.jpg" alt="Engineers reviewing architecture at night" class="photo-frame w-full aspect-[16/10] object-cover rounded-panel hover:-translate-y-1 transition-transform duration-300">
+            </div>
+
+            <div class="lg:col-span-4 text-center flex flex-col items-center gap-md py-lg">
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">
+                Where quantum ideas are built
+              </h2>
+              <p class="reveal-card font-body text-body-md text-silver max-w-sm">
+                Two focused rounds designed to reward real engineering, clear quantum intuition, and teams that ship under pressure.
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col gap-lg reveal-card" style="--rc-delay: 120ms;">
+              <img src="/assets/optics-bench.jpg" alt="Quantum optics table with mirrors and prisms" class="photo-frame w-full aspect-[16/10] object-cover rounded-panel hover:-translate-y-1 transition-transform duration-300">
+              <img src="/assets/medha-studio.jpg" alt="SIA Software Innovations twilight office studio" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel hover:-translate-y-1 transition-transform duration-300">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE SEAT CONSTELLATION: TEN FINALIST SEATS -->
+      <section class="bg-void py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col items-center gap-2xl">
+          <div class="text-center max-w-2xl flex flex-col gap-md">
+            <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">
+              Ten finalist seats at <span class="text-gold">Medha Towers</span>
+            </h2>
+            <p class="reveal-card font-body text-body-lg text-silver">
+              Out of all Round 1 squads, only the top ten advance to the 8-hour in-office Grand Finale. Tap any seat to inspect its rewards.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-md lg:gap-lg max-w-4xl reveal-card">
+            <button type="button" data-seat="1" class="seat-bubble w-24 h-24 lg:w-28 lg:h-28 rounded-full bg-surface border-2 border-gold shadow-[0_0_36px_rgba(226,168,87,0.35)] flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="font-display text-headline-md text-gold tabular-nums">01</span>
+              <span class="font-body text-[12px] text-text tabular-nums">₹10,000</span>
+            </button>
+            <button type="button" data-seat="2" class="seat-bubble w-20 h-20 lg:w-24 lg:h-24 rounded-full bg-surface border-2 border-qubit/70 shadow-[0_0_28px_rgba(110,139,255,0.28)] flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="font-display text-headline-md text-qubit tabular-nums">02</span>
+              <span class="font-body text-[12px] text-text tabular-nums">₹7,000</span>
+            </button>
+            <button type="button" data-seat="3" class="seat-bubble w-20 h-20 lg:w-24 lg:h-24 rounded-full bg-surface border-2 border-text/30 flex flex-col items-center justify-center gap-1 cursor-pointer">
+              <span class="font-display text-headline-md text-text tabular-nums">03</span>
+              <span class="font-body text-[12px] text-silver tabular-nums">₹5,000</span>
+            </button>
+            <button type="button" data-seat="4" class="seat-bubble w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-text/15 flex items-center justify-center font-display text-body-lg text-silver tabular-nums cursor-pointer">04</button>
+            <button type="button" data-seat="5" class="seat-bubble is-selected w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-gold/60 flex items-center justify-center font-display text-body-lg text-text tabular-nums cursor-pointer">05</button>
+            <button type="button" data-seat="6" class="seat-bubble w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-text/15 flex items-center justify-center font-display text-body-lg text-silver tabular-nums cursor-pointer">06</button>
+            <button type="button" data-seat="7" class="seat-bubble w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-text/15 flex items-center justify-center font-display text-body-lg text-silver tabular-nums cursor-pointer">07</button>
+            <button type="button" data-seat="8" class="seat-bubble w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-text/15 flex items-center justify-center font-display text-body-lg text-silver tabular-nums cursor-pointer">08</button>
+            <button type="button" data-seat="9" class="seat-bubble w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-text/15 flex items-center justify-center font-display text-body-lg text-silver tabular-nums cursor-pointer">09</button>
+            <button type="button" data-seat="10" class="seat-bubble w-16 h-16 lg:w-20 lg:h-20 rounded-full bg-surface border border-text/15 flex items-center justify-center font-display text-body-lg text-silver tabular-nums cursor-pointer">10</button>
+          </div>
+
+          <div id="seat-readout" class="bg-surface border border-gold/30 rounded-panel px-xl py-lg max-w-2xl w-full text-center">
+            <p class="font-body text-body-md text-text"><span class="text-gold font-label">Seat #05 · Top 10 Finalist</span> — Invited to the 8-hour in-office Grand Finale at Medha Towers with an Official Finalist Certificate.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ZIG-ZAG PINNED TIMELINE: THE EVENT AGENDA -->
+      <section id="agenda-section" class="bg-void py-24 lg:py-32 border-b border-text/10 agenda-ruled-bg relative overflow-hidden">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-2xl relative z-10">
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-md">
+            <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">
+              The Event <span class="text-gold">Agenda</span>
+            </h2>
+            <p class="reveal-card font-body text-body-lg text-silver">
+              Six milestones from registration to the 8-hour Grand Finale at SIA Software Innovations.
+            </p>
+          </div>
+
+          <div class="relative max-w-4xl mx-auto w-full py-6">
+            <svg class="block absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 896 980" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path id="agenda-zig-path" d="M 230 115 C 440 115, 450 235, 666 235 C 450 235, 440 410, 230 410 C 440 410, 450 545, 666 545 C 450 545, 440 720, 230 720 C 440 720, 450 855, 666 855" stroke="rgba(110, 139, 255, 0.38)" stroke-width="2.5" stroke-linecap="round" class="agenda-dash-path"></path>
+              <circle r="6" fill="#E2A857">
+                <animateMotion dur="9s" repeatCount="indefinite" path="M 230 115 C 440 115, 450 235, 666 235 C 450 235, 440 410, 230 410 C 440 410, 450 545, 666 545 C 450 545, 440 720, 230 720 C 440 720, 450 855, 666 855"></animateMotion>
+              </circle>
+            </svg>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-24 gap-y-16 lg:gap-y-14 relative z-10 items-start">
+              <article data-step="01" tabindex="0" class="pin-card pin-tilt-left bg-paper rounded-panel p-3.5 shadow-[0_24px_55px_rgba(0,0,0,0.55)] relative cursor-pointer w-[90%] sm:w-[82%] lg:w-full max-w-[380px] mr-auto lg:mx-0 lg:justify-self-start">
+                <span class="quantum-pin quantum-pin-gold" aria-hidden="true"></span>
+                <div class="bg-gold/15 rounded-xl p-6 pt-7 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-display text-headline-md text-void tabular-nums">01</span>
+                    <span class="font-label text-label-md text-void/70 tabular-nums">20 Jan · 6 PM</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-void">Registration Closes</h3>
+                  <p class="font-body text-body-md text-void/80">Form a squad of 3 to 5 builders at ₹299 per head before the registration portal locks.</p>
+                </div>
+              </article>
+
+              <article data-step="02" tabindex="0" class="pin-card pin-tilt-right lg:mt-24 bg-paper rounded-panel p-3.5 shadow-[0_24px_55px_rgba(0,0,0,0.55)] relative cursor-pointer w-[90%] sm:w-[82%] lg:w-full max-w-[380px] ml-auto lg:mx-0 lg:justify-self-end">
+                <span class="quantum-pin quantum-pin-qubit" aria-hidden="true"></span>
+                <div class="bg-qubit/15 rounded-xl p-6 pt-7 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-display text-headline-md text-void tabular-nums">02</span>
+                    <span class="font-label text-label-md text-void/70 tabular-nums">23 Jan · 5 PM</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-void">Round 1 Kickoff</h3>
+                  <p class="font-body text-body-md text-void/80">Official quantum problem statements unlock. Teams dissect challenges and start building.</p>
+                </div>
+              </article>
+
+              <article data-step="03" tabindex="0" class="pin-card pin-tilt-left lg:-mt-8 bg-paper rounded-panel p-3.5 shadow-[0_24px_55px_rgba(0,0,0,0.55)] relative cursor-pointer w-[90%] sm:w-[82%] lg:w-full max-w-[380px] mr-auto lg:mx-0 lg:justify-self-start">
+                <span class="quantum-pin quantum-pin-gold" aria-hidden="true"></span>
+                <div class="bg-text rounded-xl p-6 pt-7 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-display text-headline-md text-void tabular-nums">03</span>
+                    <span class="font-label text-label-md text-void/70 tabular-nums">24 Jan · 5 PM</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-void">24H Build &amp; Submit</h3>
+                  <p class="font-body text-body-md text-void/80">Design circuits, run quantum simulations overnight, and submit your prototype before 5 PM IST.</p>
+                </div>
+              </article>
+
+              <article data-step="04" tabindex="0" class="pin-card pin-tilt-right lg:mt-16 bg-paper rounded-panel p-3.5 shadow-[0_24px_55px_rgba(0,0,0,0.55)] relative cursor-pointer w-[90%] sm:w-[82%] lg:w-full max-w-[380px] ml-auto lg:mx-0 lg:justify-self-end">
+                <span class="quantum-pin quantum-pin-qubit" aria-hidden="true"></span>
+                <div class="bg-gold/15 rounded-xl p-6 pt-7 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-display text-headline-md text-void tabular-nums">04</span>
+                    <span class="font-label text-label-md text-void/70 tabular-nums">24 Jan → 1 Feb</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-void">Technical Review</h3>
+                  <p class="font-body text-body-md text-void/80">Submissions are evaluated on problem relevance, circuit design, execution clarity, and real impact.</p>
+                </div>
+              </article>
+
+              <article data-step="05" tabindex="0" class="pin-card pin-tilt-left lg:-mt-8 bg-paper rounded-panel p-3.5 shadow-[0_24px_55px_rgba(0,0,0,0.55)] relative cursor-pointer w-[90%] sm:w-[82%] lg:w-full max-w-[380px] mr-auto lg:mx-0 lg:justify-self-start">
+                <span class="quantum-pin quantum-pin-gold" aria-hidden="true"></span>
+                <div class="bg-qubit/15 rounded-xl p-6 pt-7 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-display text-headline-md text-void tabular-nums">05</span>
+                    <span class="font-label text-label-md text-void/70 tabular-nums">Top 10</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-void">Finalist Invitations</h3>
+                  <p class="font-body text-body-md text-void/80">The highest-scoring ten squads earn their seat at the in-office Grand Finale at Medha Towers.</p>
+                </div>
+              </article>
+
+              <article data-step="06" tabindex="0" class="pin-card pin-tilt-right lg:mt-16 bg-paper rounded-panel p-3.5 shadow-[0_24px_55px_rgba(0,0,0,0.55)] relative cursor-pointer w-[90%] sm:w-[82%] lg:w-full max-w-[380px] ml-auto lg:mx-0 lg:justify-self-end is-active">
+                <span class="quantum-pin quantum-pin-qubit" aria-hidden="true"></span>
+                <div class="bg-text rounded-xl p-6 pt-7 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-display text-headline-md text-void tabular-nums">06</span>
+                    <span class="font-label text-label-md text-void/70 tabular-nums">2 Feb · 8 Hours</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-void">Grand Finale &amp; Awards</h3>
+                  <p class="font-body text-body-md text-void/80">Live build and demos at SIA Software Innovations; top 3 win ₹22,000 and all finalists earn certificates.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div id="agenda-readout" class="bg-surface/90 border border-qubit/30 rounded-panel px-xl py-md max-w-2xl mx-auto w-full text-center">
+            <p class="font-body text-body-md text-text"><span class="text-gold font-label">Step 06 · Grand Finale &amp; Awards</span> — 2 February 2027 · 8-hour live finale, ₹22,000 cash pool &amp; certificates.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 3-COLUMN NOTCHED PRIZE TICKETS -->
+      <section id="prizes-section" class="bg-void py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-2xl">
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-md">
+            <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">
+              ₹22,000 in Cash Prizes
+            </h2>
+            <p class="reveal-card font-body text-body-lg text-silver">
+              Awarded to the top three squads at the Medha Towers finale, alongside official recognition certificates.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+            <div class="quantum-card-shine reveal-card relative rounded-panel overflow-hidden shadow-[0_24px_60px_rgba(226,168,87,0.22)] flex flex-col">
+              <div class="ticket-notch-left"></div>
+              <div class="ticket-notch-right"></div>
+              <div class="bg-gold text-void p-xl min-h-[188px] flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md">First Place · Champion</span>
+                  <span class="material-symbols-outlined text-[28px]" aria-hidden="true">workspace_premium</span>
+                </div>
+                <span class="font-display text-display-lg text-void tabular-nums" data-count-to="10000" data-count-prefix="₹">₹10,000</span>
+              </div>
+              <div class="bg-paper text-void p-xl flex-1 flex flex-col justify-between gap-xl border-t-2 border-dashed border-void/20">
+                <div class="flex flex-col gap-sm">
+                  <h3 class="font-headline text-headline-md text-void">Winner Trophy &amp; Certificate</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Highest-ranked quantum solution at the 8-hour Medha Towers finale.</p>
+                </div>
+                <a href="register.html" class="quantum-btn w-full inline-flex items-center justify-center bg-void text-text font-label text-label-md py-3.5 rounded-btn hover:bg-surface"><span>Compete for 1st →</span></a>
+              </div>
+            </div>
+
+            <div class="quantum-card-shine reveal-card relative rounded-panel overflow-hidden shadow-[0_20px_50px_rgba(110,139,255,0.18)] flex flex-col" style="--rc-delay: 80ms;">
+              <div class="ticket-notch-left"></div>
+              <div class="ticket-notch-right"></div>
+              <div class="bg-qubit text-void p-xl min-h-[188px] flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md">Second Place · 1st Runner-Up</span>
+                  <span class="font-display text-headline-md tabular-nums">02</span>
+                </div>
+                <span class="font-display text-display-lg text-void tabular-nums" data-count-to="7000" data-count-prefix="₹">₹7,000</span>
+              </div>
+              <div class="bg-paper text-void p-xl flex-1 flex flex-col justify-between gap-xl border-t-2 border-dashed border-void/20">
+                <div class="flex flex-col gap-sm">
+                  <h3 class="font-headline text-headline-md text-void">1st Runner-Up Certificate</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Cash award and official Runner-Up recognition from SIA Software Innovations.</p>
+                </div>
+                <a href="register.html" class="quantum-btn w-full inline-flex items-center justify-center bg-void text-text font-label text-label-md py-3.5 rounded-btn hover:bg-surface"><span>Register squad →</span></a>
+              </div>
+            </div>
+
+            <div class="quantum-card-shine reveal-card relative rounded-panel overflow-hidden flex flex-col border border-text/15 shadow-[0_20px_50px_rgba(0,0,0,0.45)]" style="--rc-delay: 160ms;">
+              <div class="ticket-notch-left"></div>
+              <div class="ticket-notch-right"></div>
+              <div class="bg-surface text-text p-xl min-h-[188px] flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-silver">Third Place · 2nd Runner-Up</span>
+                  <span class="font-display text-headline-md text-silver tabular-nums">03</span>
+                </div>
+                <span class="font-display text-display-lg text-text tabular-nums" data-count-to="5000" data-count-prefix="₹">₹5,000</span>
+              </div>
+              <div class="bg-paper text-void p-xl flex-1 flex flex-col justify-between gap-xl border-t-2 border-dashed border-void/20">
+                <div class="flex flex-col gap-sm">
+                  <h3 class="font-headline text-headline-md text-void">2nd Runner-Up Certificate</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Cash award and official Runner-Up certificate for third overall finish.</p>
+                </div>
+                <a href="register.html" class="quantum-btn w-full inline-flex items-center justify-center bg-void text-text font-label text-label-md py-3.5 rounded-btn hover:bg-surface"><span>Register squad →</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. GALLERY & WHY COMPETE -->
+      <section class="bg-void py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-2xl">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-md reveal-card">
+            <img src="/assets/medha-studio.jpg" alt="Studio workspace at twilight" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel">
+            <img src="/assets/optics-bench.jpg" alt="Quantum optics bench" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel">
+            <img src="/assets/cryostat-trophy.png" alt="Golden cryostat trophy" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel bg-void">
+            <img src="/assets/quantum-processor.jpg" alt="Superconducting quantum processor" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel">
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center pt-lg">
+            <div class="lg:col-span-5 reveal-card">
+              <img src="/assets/night-sprint.jpg" alt="Team collaborating on a quantum project" class="photo-frame w-full aspect-[4/3] object-cover rounded-panel">
+            </div>
+            <div class="lg:col-span-7 flex flex-col gap-lg">
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-headline-lg text-text">
+                Why compete at <span class="text-gold">APEX QUANTUM?</span>
+              </h2>
+              <div class="border-t border-text/10 reveal-card">
+                <details class="group border-b border-text/10 py-md" open>
+                  <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
+                    <span class="font-label text-label-lg text-text">Real quantum problem statements, not toy prompts</span>
+                    <span class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
+                  </summary>
+                  <p class="pt-sm font-body text-body-md text-silver">Tackle applied challenges in quantum optimization, cryptography, and simulation designed by engineers.</p>
+                </details>
+                <details class="group border-b border-text/10 py-md">
+                  <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
+                    <span class="font-label text-label-lg text-text">8-hour in-office finale at SIA Software Innovations</span>
+                    <span class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
+                  </summary>
+                  <p class="pt-sm font-body text-body-md text-silver">Top 10 squads present live at Medha Towers, Gannavaram, with direct feedback from technical judges.</p>
+                </details>
+                <details class="group border-b border-text/10 py-md">
+                  <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
+                    <span class="font-label text-label-lg text-text">₹22,000 prize pool &amp; verified builder credentials</span>
+                    <span class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
+                  </summary>
+                  <p class="pt-sm font-body text-body-md text-silver">Win cash awards and official Winner, Runner-Up, or Top 10 Finalist certificates from SIA Software Innovations.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. VENUE & FINAL CTA -->
+      <section class="bg-surface py-24 lg:py-32">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-lg">
+            <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">
+              Let’s meet at <span class="gold-shimmer">APEX QUANTUM HACKATHON</span>
+            </h2>
+            <p class="reveal-card font-body text-body-lg text-silver">
+              SIA Software Innovations Private Limited · Medha Towers, Gannavaram. Round 1 starts 23 January at 5 PM; registration closes 20 January at 6 PM.
+            </p>
+            <div class="flex flex-wrap gap-md pt-sm reveal-card">
+              <a href="register.html" data-magnetic="0.18" class="quantum-btn inline-flex items-center justify-center bg-gold text-void font-label text-label-lg px-xl py-4 rounded-btn hover:bg-text shadow-[0_12px_32px_rgba(226,168,87,0.25)]">
+                <span>Register your squad →</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6 reveal-card">
+            <div class="quantum-card-shine rounded-panel overflow-hidden border border-gold/30 shadow-[0_24px_64px_rgba(0,0,0,0.55)]">
+              <img src="/assets/finale-venue.jpg" alt="Medha Towers twilight finale floor with golden Bloch-sphere centerpiece" class="w-full aspect-video object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="contact" class="site-footer text-silver overflow-hidden">
+      <div class="footer-aura" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-[1320px] mx-auto px-page-margin pt-20 sm:pt-24 lg:pt-28 pb-10 sm:pb-12">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.75fr)_minmax(0,1.05fr)_minmax(0,1.2fr)] gap-y-12 gap-x-10 lg:gap-x-8 pb-16 sm:pb-20">
+          <div class="sm:col-span-2 lg:col-span-1 flex flex-col gap-5">
+            <a href="index.html" class="inline-flex items-center self-start rounded-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" aria-label="APEX QUANTUM 2027 home">
+              <img src="/assets/sia-logo.png" alt="SIA Software Innovations" class="h-11 w-auto object-contain mix-blend-screen">
+            </a>
+            <div class="flex flex-col gap-2 max-w-sm">
+              <p class="font-label text-label-md text-text">SIA Software Innovations Private Limited</p>
+              <p class="font-body text-[15px] leading-relaxed text-silver/85">
+                Learn quantum, build quantum. A 24-hour problem-statement hackathon culminating in an 8-hour finale.
+              </p>
+            </div>
+            <a href="register.html" class="inline-flex items-center gap-2 self-start font-label text-[15px] text-gold hover:text-text transition-colors group pt-1">
+              <span>Register your team</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+
+          <nav class="flex flex-col gap-4" aria-label="Footer navigation">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Explore</h3>
+            <ul class="flex flex-col gap-3 font-body text-[15px]">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="format-prizes.html" class="footer-link is-current">Format &amp; Prizes</a></li>
+              <li><a href="guidelines.html" class="footer-link">Guidelines</a></li>
+              <li><a href="register.html" class="footer-link">Register team</a></li>
+            </ul>
+          </nav>
+
+          <div class="flex flex-col gap-4">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Key Dates</h3>
+            <ul class="flex flex-col gap-3 font-body text-[15px] tabular-nums">
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Registration closes</span>
+                <span class="text-text font-medium shrink-0">20 Jan, 6 PM</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Round 1 sprint</span>
+                <span class="text-text font-medium shrink-0">23–24 Jan</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Grand Finale</span>
+                <span class="text-gold font-medium shrink-0">2 Feb · 8h</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4">
+                <span class="text-silver/75">Prize pool</span>
+                <span class="text-text font-medium shrink-0">₹22,000</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Venue &amp; Contact</h3>
+            <div class="flex flex-col gap-3.5 font-body text-[15px]">
+              <div class="flex items-start gap-2.5 text-silver/90">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                <span class="leading-relaxed">Medha Towers, Gannavaram<br>Andhra Pradesh, India</span>
+              </div>
+              <a href="mailto:info@siasoftwareinnovations.com" class="inline-flex items-start gap-2.5 text-silver/90 hover:text-gold transition-colors">
+                <span class="material-symbols-outlined text-[18px] text-qubit shrink-0 mt-0.5" aria-hidden="true">mail</span>
+                <span class="text-[14px] xl:text-[15px] leading-snug [overflow-wrap:anywhere]">info@siasoftwareinnovations.com</span>
+              </a>
+              <p class="text-[14px] text-muted pt-1 leading-relaxed">
+                Open to students, professionals &amp; independent builders.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark-wrap border-t border-text/10 pt-10 sm:pt-12 pb-8 sm:pb-10">
+          <p class="footer-wordmark reveal-card font-display uppercase select-none text-center whitespace-nowrap" aria-label="APEX QUANTUM">
+            APEX QUANTUM
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-text/10 font-body text-[13.5px] text-muted">
+          <p class="tabular-nums">© 2027 SIA Software Innovations Private Limited. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <span class="hidden md:inline text-silver/65">APEX QUANTUM 2027</span>
+            <button type="button" data-scroll-top class="footer-top-btn inline-flex items-center gap-1.5 font-label text-[13.5px] text-silver hover:text-gold cursor-pointer">
+              <span>Back to top</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script type="module" src="/src/motion.js"></script>
+  <script type="module">
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Interactive Top 10 Finalist Seat Selector
+    const seatBtns = document.querySelectorAll('.seat-bubble');
+    const readout = document.getElementById('seat-readout');
+    const seatDetails = {
+      '1': { title: 'Seat #01 · Champion', desc: '₹10,000 cash prize, Winner Trophy, and Official Winner Certificate at Medha Towers.' },
+      '2': { title: 'Seat #02 · 1st Runner-Up', desc: '₹7,000 cash prize and Official 1st Runner-Up Certificate at Medha Towers.' },
+      '3': { title: 'Seat #03 · 2nd Runner-Up', desc: '₹5,000 cash prize and Official 2nd Runner-Up Certificate at Medha Towers.' },
+    };
+    seatBtns.forEach((sb) => {
+      sb.addEventListener('click', () => {
+        seatBtns.forEach((b) => b.classList.remove('is-selected'));
+        sb.classList.add('is-selected');
+        const num = sb.getAttribute('data-seat');
+        const info = seatDetails[num] || {
+          title: `Seat #${num.length === 1 ? '0' + num : num} · Top 10 Finalist`,
+          desc: 'Invited to the 8-hour in-office Grand Finale at Medha Towers with an Official Finalist Certificate.',
+        };
+        readout.innerHTML = `<p class="font-body text-body-md text-text"><span class="text-gold font-label">${info.title}</span> — ${info.desc}</p>`;
+      });
+    });
+
+    // Interactive Zig-Zag Pinned Agenda Cards
+    const pinCards = document.querySelectorAll('.pin-card');
+    const agendaReadout = document.getElementById('agenda-readout');
+    const stepMeta = {
+      '01': { title: 'Step 01 · Registration Closes', desc: '20 January 2027, 6:00 PM IST · Teams of 3–5 at ₹299/head.' },
+      '02': { title: 'Step 02 · Round 1 Kickoff', desc: '23 January 2027, 5:00 PM IST · Official problem statements unlock.' },
+      '03': { title: 'Step 03 · 24H Build & Submit', desc: '24 January 2027, 5:00 PM IST · Submit working quantum prototype.' },
+      '04': { title: 'Step 04 · Technical Review', desc: '24 Jan → 1 Feb 2027 · Evaluated on quantum rigor, execution, and impact.' },
+      '05': { title: 'Step 05 · Finalist Invitations', desc: 'Top 10 squads earn their in-office seat at Medha Towers, Gannavaram.' },
+      '06': { title: 'Step 06 · Grand Finale & Awards', desc: '2 February 2027 · 8-hour live finale, ₹22,000 cash pool & certificates.' },
+    };
+    const activateStep = (card) => {
+      pinCards.forEach((c) => c.classList.remove('is-active'));
+      card.classList.add('is-active');
+      const info = stepMeta[card.getAttribute('data-step')];
+      if (info && agendaReadout) {
+        agendaReadout.innerHTML = `<p class="font-body text-body-md text-text"><span class="text-gold font-label">${info.title}</span> — ${info.desc}</p>`;
+      }
+    };
+    pinCards.forEach((card) => {
+      card.addEventListener('click', () => activateStep(card));
+      card.addEventListener('mouseenter', () => activateStep(card));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activateStep(card);
+        }
+      });
+    });
+
+    // Interactive Hero Quantum Particle Canvas
+    const canvas = document.getElementById('hero-quantum-canvas');
+    if (canvas && !prefersReduced) {
+      const ctx = canvas.getContext('2d');
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let width = 0, height = 0;
+      const mouse = { x: -9999, y: -9999 };
+      const resizeCanvas = () => {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        width = rect.width;
+        height = rect.height;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      };
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      const particles = Array.from({ length: 38 }, (_, i) => ({
+        x: Math.random() * (width || 1200),
+        y: Math.random() * (height || 640),
+        vx: (Math.random() - 0.5) * 0.45,
+        vy: (Math.random() - 0.5) * 0.45,
+        r: Math.random() * 2 + 1.2,
+        gold: i % 3 === 0,
+      }));
+
+      canvas.parentElement.addEventListener('pointermove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      canvas.parentElement.addEventListener('pointerleave', () => {
+        mouse.x = -9999;
+        mouse.y = -9999;
+      });
+
+      const tick = () => {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+          const dxm = mouse.x - p.x;
+          const dym = mouse.y - p.y;
+          const dm = Math.hypot(dxm, dym);
+          if (dm < 160 && dm > 1) {
+            p.x += (dxm / dm) * 0.35;
+            p.y += (dym / dm) * 0.35;
+          }
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.gold ? 'rgba(226, 168, 87, 0.7)' : 'rgba(110, 139, 255, 0.65)';
+          ctx.fill();
+          for (let j = i + 1; j < particles.length; j++) {
+            const q = particles[j];
+            const dist = Math.hypot(p.x - q.x, p.y - q.y);
+            if (dist < 135) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.strokeStyle = `rgba(110, 139, 255, ${0.18 * (1 - dist / 135)})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+  </script>
+</body>
+</html>

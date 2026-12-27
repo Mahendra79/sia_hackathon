@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Registration — APEX QUANTUM 2027</title>
+  <meta name="description" content="Register your squad of 3 to 5 builders for APEX QUANTUM 2027. Round 1 starts 23 January at 5 PM IST.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="bg-void text-text font-body antialiased selection:bg-gold selection:text-void">
+  <div class="quantum-grain" aria-hidden="true"></div>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- SHARED FLOATING HEADER -->
+    <header id="site-header" data-always-floating="true" class="fixed top-0 inset-x-0 z-50 is-floating">
+      <div id="header-inner" class="max-w-[1200px] mx-auto px-page-margin h-[70px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="flex items-center gap-sm rounded-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" aria-label="APEX QUANTUM 2027 home">
+          <img src="/assets/sia-logo.png" alt="SIA Software Innovations" class="h-10 w-auto object-contain mix-blend-screen">
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-xl" aria-label="Main navigation">
+          <a href="index.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Home</a>
+          <a href="format-prizes.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Format &amp; Prizes</a>
+          <a href="guidelines.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Guidelines</a>
+        </nav>
+
+        <div class="flex items-center gap-md">
+          <a href="register.html" class="quantum-btn hidden sm:inline-flex items-center justify-center bg-gold text-void font-label text-label-md px-lg py-3 rounded-btn hover:bg-text">
+            <span>Register team</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 bg-surface/85 text-text border border-text/15 rounded-btn">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="lg:hidden max-w-[1200px] mx-auto mt-2 bg-surface/95 backdrop-blur-xl border border-text/15 rounded-panel px-page-margin py-lg shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
+        <nav class="flex flex-col gap-sm" aria-label="Mobile navigation">
+          <a href="index.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Home</a>
+          <a href="format-prizes.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Format &amp; Prizes</a>
+          <a href="guidelines.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Guidelines</a>
+          <a href="register.html" class="quantum-btn mt-3 inline-flex items-center justify-center bg-gold text-void font-label text-label-lg px-lg py-3.5 rounded-btn"><span>Register team</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 pt-32 pb-24 lg:pt-36 lg:pb-28 bg-void">
+      <div class="max-w-[1240px] mx-auto px-page-margin">
+
+        <div data-spotlight class="bg-surface text-text rounded-panel shadow-[0_32px_90px_rgba(0,0,0,0.65)] border border-text/15 p-lg sm:p-2xl lg:p-3xl flex flex-col gap-2xl">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+
+            <!-- LEFT COLUMN -->
+            <div class="lg:col-span-5 flex flex-col justify-between gap-xl pt-sm">
+              <div class="flex flex-col gap-md">
+                <h1 data-fx="hero-title" data-fx-delay="70" data-fx-step="80" class="font-display text-display-lg-mobile lg:text-display-lg text-text leading-none tracking-tight">
+                  Let’s Build <span class="gold-shimmer">Quantum.</span>
+                </h1>
+                <p data-fx="hero-fade" data-fx-delay="320" class="font-body text-body-md text-silver max-w-sm">
+                  Register your squad of 3 to 5 builders for APEX QUANTUM 2027. Round 1 starts 23 January at 5 PM IST.
+                </p>
+              </div>
+
+              <div data-fx="hero-fade" data-fx-delay="420" class="py-md flex items-center justify-start">
+                <svg viewBox="0 0 320 220" class="w-full max-w-[300px] h-auto" aria-label="Minimalist illustration of a builder launching a quantum paper plane">
+                  <line x1="24" y1="196" x2="220" y2="196" stroke="#EEF1F7" stroke-width="1.5" stroke-linecap="round"></line>
+                  <polygon points="124,196 144,142 204,142 184,196" fill="#0E1220" stroke="#EEF1F7" stroke-width="1.5" stroke-linejoin="round"></polygon>
+                  <circle cx="94" cy="116" r="10" fill="#EEF1F7"></circle>
+                  <path d="M54 196 C54 152, 74 134, 102 134 C118 134, 126 148, 126 168 L126 196" fill="#0E1220" stroke="#EEF1F7" stroke-width="1.5" stroke-linejoin="round"></path>
+                  <path d="M108 148 C134 140, 158 114, 168 78 L182 82 C174 122, 148 154, 114 166" fill="#0E1220" stroke="#EEF1F7" stroke-width="1.5" stroke-linejoin="round"></path>
+                  <g class="plane-float">
+                    <polygon points="132,54 246,32 174,80" fill="#151B2E" stroke="#EEF1F7" stroke-width="1.5" stroke-linejoin="round"></polygon>
+                    <polygon points="174,80 246,32 192,88" fill="#E2A857" fill-opacity="0.45" stroke="#EEF1F7" stroke-width="1.5" stroke-linejoin="round"></polygon>
+                    <line x1="174" y1="80" x2="246" y2="32" stroke="#EEF1F7" stroke-width="1.2"></line>
+                    <path d="M114 78 Q128 66 142 62" fill="none" stroke="#E2A857" stroke-width="1.5" stroke-dasharray="3 3"></path>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: FORM -->
+            <div class="lg:col-span-7 bg-void border border-text/15 rounded-panel p-lg sm:p-2xl shadow-[0_16px_48px_rgba(0,0,0,0.45)] reveal-card is-in">
+
+              <div class="flex items-center justify-between gap-md pb-md mb-md border-b border-text/10">
+                <span class="font-label text-label-md text-text">Team Registration</span>
+              </div>
+
+              <div id="form-error" hidden role="alert" class="mb-lg p-md rounded-btn bg-error/15 border border-error text-error font-body text-body-sm">
+                Please fill in all required fields marked with * before submitting.
+              </div>
+
+              <form id="registration-form" novalidate class="flex flex-col gap-lg">
+                <div class="u-field">
+                  <label for="team-name" class="block font-body text-[13px] text-silver">Team name*</label>
+                  <input id="team-name" type="text" required placeholder="Quantum Lattice" class="u-input sound-input">
+                  <span class="u-bar"></span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+                  <div class="u-field">
+                    <label for="leader-name" class="block font-body text-[13px] text-silver">Team leader name*</label>
+                    <input id="leader-name" type="text" required placeholder="Full name" class="u-input sound-input">
+                    <span class="u-bar"></span>
+                  </div>
+                  <div class="u-field">
+                    <label for="leader-email" class="block font-body text-[13px] text-silver">Leader email*</label>
+                    <input id="leader-email" type="email" required placeholder="leader@domain.com" class="u-input sound-input">
+                    <span class="u-bar"></span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+                  <div class="u-field">
+                    <label for="leader-phone" class="block font-body text-[13px] text-silver">Phone number*</label>
+                    <input id="leader-phone" type="tel" required placeholder="+91 98765 43210" class="u-input sound-input">
+                    <span class="u-bar"></span>
+                  </div>
+                  <div class="u-field">
+                    <label for="leader-org" class="block font-body text-[13px] text-silver">College or company*</label>
+                    <input id="leader-org" type="text" required placeholder="Institution or organization" class="u-input sound-input">
+                    <span class="u-bar"></span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-sm pt-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-body text-[13px] text-silver">Squad size &amp; total fee*</span>
+                    <span id="live-fee-badge" class="font-label text-label-md text-gold tabular-nums">₹897 total</span>
+                  </div>
+                  <div class="flex flex-wrap gap-2" role="group" aria-label="Select squad size">
+                    <button type="button" data-size="3" class="size-pill px-4 py-2.5 min-h-[42px] rounded-btn border border-gold bg-gold text-void font-body text-[13px] font-semibold transition-colors cursor-pointer tabular-nums">
+                      3 Members · ₹897
+                    </button>
+                    <button type="button" data-size="4" class="size-pill px-4 py-2.5 min-h-[42px] rounded-btn border border-text/20 bg-surface text-text font-body text-[13px] hover:border-gold transition-colors cursor-pointer tabular-nums">
+                      4 Members · ₹1,196
+                    </button>
+                    <button type="button" data-size="5" class="size-pill px-4 py-2.5 min-h-[42px] rounded-btn border border-text/20 bg-surface text-text font-body text-[13px] hover:border-gold transition-colors cursor-pointer tabular-nums">
+                      5 Members · ₹1,495
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-md pt-xs">
+                  <span class="font-body text-[13px] text-silver">Other team members*</span>
+                  <div id="members-container" class="flex flex-col gap-md"></div>
+                </div>
+
+                <div class="u-field">
+                  <label for="project-notes" class="block font-body text-[13px] text-silver">Preferred challenge track or project notes</label>
+                  <input id="project-notes" type="text" placeholder="e.g. Quantum Optimization, QML, or Undecided" class="u-input sound-input">
+                  <span class="u-bar"></span>
+                </div>
+
+                <div class="pt-md flex flex-wrap items-center justify-between gap-md">
+                  <button type="submit" id="submit-reg-btn" data-magnetic="0.14" class="wow-btn inline-flex items-center justify-center gap-3 bg-gold text-void font-label text-label-md px-xl py-4 rounded-btn cursor-pointer">
+                    <span id="submit-btn-text">Complete Registration</span>
+                    <span class="material-symbols-outlined btn-arrow text-[18px] text-void" aria-hidden="true">north_east</span>
+                  </button>
+                  <span class="font-body text-[13px] text-silver tabular-nums">₹299 per member · Closes 20 Jan</span>
+                  <button type="button" id="new-reg-btn" hidden class="font-body text-[13px] text-silver underline hover:text-gold cursor-pointer">Start a new registration</button>
+                </div>
+              </form>
+
+              <div id="reg-success" hidden class="py-xl flex flex-col gap-lg">
+                <div class="inline-flex items-center gap-2 text-gold font-label text-label-md">
+                  <span class="material-symbols-outlined text-gold" aria-hidden="true">verified</span>
+                  <span>Registration Recorded · <span id="success-reg-id" class="tabular-nums">AQ-01</span></span>
+                </div>
+                <h2 class="font-display text-display-lg-mobile text-text leading-tight">
+                  Welcome to Round 1, <span id="success-team-name" class="text-gold">Squad</span>.
+                </h2>
+                <p class="font-body text-body-md text-silver tabular-nums">
+                  Your slot for <strong id="success-count" class="text-text">3 members</strong> (<strong id="success-fee" class="text-gold">₹897</strong>) is for 23 January 2027 at 5:00 PM IST. <span id="success-payment">Your payment is pending.</span> Please save your registration ID.
+                </p>
+                <div class="flex flex-wrap gap-md pt-sm">
+                  <a href="format-prizes.html" class="wow-btn inline-flex items-center gap-2 bg-gold text-void font-label text-label-md px-lg py-3.5 rounded-btn">
+                    <span>Explore Format &amp; Prizes</span>
+                    <span class="material-symbols-outlined btn-arrow text-[18px] text-void" aria-hidden="true">north_east</span>
+                  </a>
+                  <a href="index.html" class="inline-flex items-center justify-center border border-text/25 text-text font-label text-label-md px-lg py-3.5 rounded-btn hover:border-gold transition-colors">
+                    Back to Home
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-lg pt-lg border-t border-text/10 text-center">
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-[13px] text-silver">Round 1 starts</span>
+              <span class="font-label text-label-md text-text tabular-nums">23 Jan 2027, 5 PM IST</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-[13px] text-silver">Registration closes</span>
+              <span class="font-label text-label-md text-text tabular-nums">20 Jan 2027, 6 PM IST</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-[13px] text-silver">Need help?</span>
+              <a href="mailto:info@siasoftwareinnovations.com" class="font-label text-label-md text-gold underline hover:text-text break-all">info@siasoftwareinnovations.com</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <footer id="contact" class="site-footer text-silver overflow-hidden">
+      <div class="footer-aura" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-[1320px] mx-auto px-page-margin pt-20 sm:pt-24 lg:pt-28 pb-10 sm:pb-12">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.75fr)_minmax(0,1.05fr)_minmax(0,1.2fr)] gap-y-12 gap-x-10 lg:gap-x-8 pb-16 sm:pb-20">
+          <div class="sm:col-span-2 lg:col-span-1 flex flex-col gap-5">
+            <a href="index.html" class="inline-flex items-center self-start rounded-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" aria-label="APEX QUANTUM 2027 home">
+              <img src="/assets/sia-logo.png" alt="SIA Software Innovations" class="h-11 w-auto object-contain mix-blend-screen">
+            </a>
+            <div class="flex flex-col gap-2 max-w-sm">
+              <p class="font-label text-label-md text-text">SIA Software Innovations Private Limited</p>
+              <p class="font-body text-[15px] leading-relaxed text-silver/85">
+                Learn quantum, build quantum. A 24-hour problem-statement hackathon culminating in an 8-hour finale.
+              </p>
+            </div>
+            <a href="register.html" class="inline-flex items-center gap-2 self-start font-label text-[15px] text-gold hover:text-text transition-colors group pt-1">
+              <span>Register your team</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+
+          <nav class="flex flex-col gap-4" aria-label="Footer navigation">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Explore</h3>
+            <ul class="flex flex-col gap-3 font-body text-[15px]">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="format-prizes.html" class="footer-link">Format &amp; Prizes</a></li>
+              <li><a href="guidelines.html" class="footer-link">Guidelines</a></li>
+              <li><a href="register.html" class="footer-link is-current">Register team</a></li>
+            </ul>
+          </nav>
+
+          <div class="flex flex-col gap-4">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Key Dates</h3>
+            <ul class="flex flex-col gap-3 font-body text-[15px] tabular-nums">
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Registration closes</span>
+                <span class="text-text font-medium shrink-0">20 Jan, 6 PM</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Round 1 sprint</span>
+                <span class="text-text font-medium shrink-0">23–24 Jan</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Grand Finale</span>
+                <span class="text-gold font-medium shrink-0">2 Feb · 8h</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4">
+                <span class="text-silver/75">Prize pool</span>
+                <span class="text-text font-medium shrink-0">₹22,000</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Venue &amp; Contact</h3>
+            <div class="flex flex-col gap-3.5 font-body text-[15px]">
+              <div class="flex items-start gap-2.5 text-silver/90">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                <span class="leading-relaxed">Medha Towers, Gannavaram<br>Andhra Pradesh, India</span>
+              </div>
+              <a href="mailto:info@siasoftwareinnovations.com" class="inline-flex items-start gap-2.5 text-silver/90 hover:text-gold transition-colors">
+                <span class="material-symbols-outlined text-[18px] text-qubit shrink-0 mt-0.5" aria-hidden="true">mail</span>
+                <span class="text-[14px] xl:text-[15px] leading-snug [overflow-wrap:anywhere]">info@siasoftwareinnovations.com</span>
+              </a>
+              <p class="text-[14px] text-muted pt-1 leading-relaxed">
+                Open to students, professionals &amp; independent builders.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark-wrap border-t border-text/10 pt-10 sm:pt-12 pb-8 sm:pb-10">
+          <p class="footer-wordmark reveal-card font-display uppercase select-none text-center whitespace-nowrap" aria-label="APEX QUANTUM">
+            APEX QUANTUM
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-text/10 font-body text-[13.5px] text-muted">
+          <p class="tabular-nums">© 2027 SIA Software Innovations Private Limited. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <span class="hidden md:inline text-silver/65">APEX QUANTUM 2027</span>
+            <button type="button" data-scroll-top class="footer-top-btn inline-flex items-center gap-1.5 font-label text-[13.5px] text-silver hover:text-gold cursor-pointer">
+              <span>Back to top</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/motion.js"></script>
+  <script type="module">
+    let audioCtx = null;
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playKeySound(isSpace) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = isSpace ? 'triangle' : 'sine';
+      const baseFreq = isSpace ? 520 : 660 + Math.random() * 140;
+      osc.frequency.setValueAtTime(baseFreq, now);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.55, now + 0.038);
+      gain.gain.setValueAtTime(0.06, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.042);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.045);
+    }
+
+    function playSuccessChime() {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      [523.25, 659.25, 783.99, 1046.5].forEach((freq, idx) => {
+        const now = ctx.currentTime + idx * 0.075;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.07, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.3);
+      });
+    }
+
+    function bindTypingEffects(container) {
+      container.querySelectorAll('.sound-input').forEach((inp) => {
+        if (inp.dataset.soundBound) return;
+        inp.dataset.soundBound = '1';
+        inp.addEventListener('input', () => {
+          playKeySound((inp.value || '').slice(-1) === ' ');
+          const bar = inp.nextElementSibling;
+          if (bar?.classList.contains('u-bar')) {
+            bar.classList.remove('is-typing');
+            void bar.offsetWidth;
+            bar.classList.add('is-typing');
+          }
+        });
+      });
+    }
+
+    let memberCount = 3;
+    const feePerPerson = 299;
+    const sizePills = Array.from(document.querySelectorAll('.size-pill'));
+    const membersContainer = document.getElementById('members-container');
+    const liveFeeBadge = document.getElementById('live-fee-badge');
+
+    function renderMemberRows() {
+      if (!membersContainer) return;
+      membersContainer.innerHTML = '';
+      for (let i = 2; i <= memberCount; i++) {
+        const row = document.createElement('div');
+        row.className = 'grid grid-cols-1 sm:grid-cols-2 gap-lg member-row';
+        row.innerHTML =
+          `<div class="u-field"><input type="text" required placeholder="Member ${i} full name*" class="u-input sound-input member-name-input"><span class="u-bar"></span></div>` +
+          `<div class="u-field"><input type="email" required placeholder="Member ${i} email*" class="u-input sound-input member-email-input"><span class="u-bar"></span></div>`;
+        membersContainer.appendChild(row);
+      }
+      bindTypingEffects(membersContainer);
+    }
+
+    sizePills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        memberCount = parseInt(pill.getAttribute('data-size'), 10);
+        playKeySound(true);
+        sizePills.forEach((p) => {
+          p.classList.remove('bg-gold', 'text-void', 'border-gold', 'font-semibold');
+          p.classList.add('bg-surface', 'text-text', 'border-text/20');
+        });
+        pill.classList.remove('bg-surface', 'text-text', 'border-text/20');
+        pill.classList.add('bg-gold', 'text-void', 'border-gold', 'font-semibold');
+        if (liveFeeBadge) liveFeeBadge.textContent = `₹${(memberCount * feePerPerson).toLocaleString('en-IN')} total`;
+        renderMemberRows();
+      });
+    });
+
+    bindTypingEffects(document);
+    renderMemberRows();
+
+    const submitBtn = document.getElementById('submit-reg-btn');
+    submitBtn?.addEventListener('click', (e) => {
+      const rect = submitBtn.getBoundingClientRect();
+      const ripple = document.createElement('span');
+      const size = Math.max(rect.width, rect.height);
+      ripple.className = 'ripple-circle';
+      ripple.style.width = `${size}px`;
+      ripple.style.height = `${size}px`;
+      ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+      ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+      submitBtn.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 650);
+    });
+
+    const form = document.getElementById('registration-form');
+    const formError = document.getElementById('form-error');
+    const regSuccess = document.getElementById('reg-success');
+    const submitBtnText = document.getElementById('submit-btn-text');
+
+    function showFormError(msg) {
+      if (!formError) return;
+      formError.textContent = msg;
+      formError.hidden = false;
+      formError.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    /* ---- Payment (Razorpay Checkout) ----
+       `pending` is a saved registration that still has to be paid. It is kept for this tab,
+       so a reload or a cancelled payment never creates a second registration. */
+    const PENDING_KEY = 'aq-pending-payment';
+    const newRegBtn = document.getElementById('new-reg-btn');
+    let pending = null;
+    try {
+      pending = JSON.parse(sessionStorage.getItem(PENDING_KEY));
+    } catch { /* storage unavailable */ }
+
+    function setPending(value) {
+      pending = value;
+      try {
+        if (value) sessionStorage.setItem(PENDING_KEY, JSON.stringify(value));
+        else sessionStorage.removeItem(PENDING_KEY);
+      } catch { /* storage unavailable */ }
+    }
+
+    const rupees = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
+
+    function setBusy(text) {
+      submitBtn.disabled = Boolean(text);
+      submitBtnText.textContent = text
+        || (!pending ? 'Complete Registration' : pending.proof ? 'Check payment again' : `Pay ${rupees(pending.feeTotal)}`);
+      // Details are already saved once a payment is pending, so they can no longer be edited here.
+      form.querySelectorAll('input, .size-pill').forEach((el) => { el.disabled = Boolean(pending); });
+      newRegBtn.hidden = !pending || Boolean(pending.proof) || Boolean(text);
+    }
+
+    async function postJson(url, payload) {
+      const resp = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok) throw new Error(data.error || 'Something went wrong. Please try again.');
+      return data;
+    }
+
+    const friendly = (err) => (err instanceof TypeError ? 'Network error. Please check your connection and try again.' : err.message);
+
+    function showSuccess(data) {
+      playSuccessChime();
+      document.getElementById('success-reg-id').textContent = data.id;
+      document.getElementById('success-team-name').textContent = data.teamName;
+      document.getElementById('success-count').textContent = `${data.size} members`;
+      document.getElementById('success-fee').textContent = rupees(data.amountPaid ?? data.feeTotal);
+      document.getElementById('success-payment').textContent = data.paymentId
+        ? `Payment received (ID ${data.paymentId}).`
+        : 'Your payment is pending.';
+      formError.hidden = true;
+      form.hidden = true;
+      regSuccess.hidden = false;
+    }
+
+    function loadCheckout() {
+      if (window.Razorpay) return Promise.resolve();
+      return new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = 'https://checkout.razorpay.com/v1/checkout.js';
+        script.onload = resolve;
+        script.onerror = () => {
+          script.remove();
+          reject(new Error('Could not open the payment window. Check your connection or ad blocker, then try again.'));
+        };
+        document.head.appendChild(script);
+      });
+    }
+
+    // Resolves with Razorpay's signed response, or null if the visitor closes the window.
+    function openCheckout() {
+      return new Promise((resolve) => {
+        new window.Razorpay({
+          key: pending.checkout.key,
+          order_id: pending.checkout.orderId,
+          amount: pending.checkout.amount,
+          currency: pending.checkout.currency,
+          name: 'APEX QUANTUM 2027',
+          description: `${pending.id} · ${pending.size} members`,
+          prefill: pending.prefill,
+          handler: resolve,
+          modal: { ondismiss: () => resolve(null) },
+        }).open();
+      });
+    }
+
+    async function pay() {
+      if (!pending.proof) {
+        setBusy('Opening payment…');
+        await loadCheckout();
+        const proof = await openCheckout();
+        if (!proof) {
+          throw new Error(`Registration ${pending.id} is saved, but it is not confirmed until you pay ${rupees(pending.feeTotal)}.`);
+        }
+        setPending({ ...pending, proof });
+      }
+      setBusy('Confirming payment…');
+      const result = await postJson('/api/payment/verify', pending.proof);
+      setPending(null);
+      showSuccess(result);
+    }
+
+    newRegBtn.addEventListener('click', () => {
+      setPending(null);
+      formError.hidden = true;
+      setBusy('');
+    });
+
+    if (pending) {
+      setBusy('');
+      showFormError(pending.proof
+        ? `We still need to confirm your payment for registration ${pending.id}. You do not need to pay again.`
+        : `Registration ${pending.id} is saved. Pay ${rupees(pending.feeTotal)} to confirm it.`);
+    }
+
+    form?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!pending) {
+        const missing = Array.from(form.querySelectorAll('input[required]')).some((el) => !el.value.trim());
+        if (missing) {
+          showFormError('Please fill in all required fields marked with * before submitting.');
+          return;
+        }
+      }
+      const value = (id) => document.getElementById(id).value.trim();
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const leaderEmail = value('leader-email');
+      if (!pending && !emailRe.test(leaderEmail)) {
+        showFormError('Please enter a valid team leader email address.');
+        return;
+      }
+      const members = Array.from(document.querySelectorAll('#members-container .member-row')).map((row) => ({
+        name: row.querySelector('.member-name-input')?.value.trim() || '',
+        email: row.querySelector('.member-email-input')?.value.trim() || '',
+      }));
+      if (!pending && members.some((m) => !emailRe.test(m.email))) {
+        showFormError('Please enter a valid email address for every team member.');
+        return;
+      }
+
+      formError.hidden = true;
+      try {
+        if (!pending) {
+          setBusy('Submitting…');
+          const data = await postJson('/api/register', {
+            teamName: value('team-name'),
+            leaderName: value('leader-name'),
+            leaderEmail,
+            leaderPhone: value('leader-phone'),
+            leaderOrg: value('leader-org'),
+            memberCount,
+            members,
+            projectNotes: value('project-notes'),
+          });
+          if (!data.checkout) {
+            showSuccess(data);
+            return;
+          }
+          setPending({
+            ...data,
+            prefill: { name: value('leader-name'), email: leaderEmail, contact: value('leader-phone') },
+          });
+        }
+        await pay();
+      } catch (err) {
+        showFormError(friendly(err));
+      } finally {
+        setBusy('');
+      }
+    });
+  </script>
+</body>
+</html>

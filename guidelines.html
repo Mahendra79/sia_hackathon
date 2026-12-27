@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidelines &amp; Official Rules — APEX QUANTUM 2027</title>
+  <meta name="description" content="Official rules, eligibility, format, submission guidelines, judging rubric, and conduct terms for APEX QUANTUM 2027.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="bg-void text-text font-body antialiased selection:bg-gold selection:text-void">
+  <div class="quantum-grain" aria-hidden="true"></div>
+
+  <!-- DESKTOP-ONLY INTERACTIVE 3D CHARACTER COMPANION (>= 1200px) -->
+  <div id="companion-stage" class="fixed inset-0 z-40 overflow-hidden" aria-hidden="true">
+    <div id="companion-anchor" class="absolute top-0 left-0 will-change-transform" style="transform: translate3d(960px, 380px, 0);">
+      <div id="companion-rig" class="relative flex flex-col items-center">
+        <div id="companion-flip" class="transition-transform duration-300">
+          <div id="companion-tilt" class="transition-transform duration-150">
+            <div id="companion-body" class="state-inspect">
+              <img src="/assets/quantum-mascot.png" alt="" class="w-16 sm:w-20 xl:w-32 h-auto select-none drop-shadow-[0_22px_34px_rgba(0,0,0,0.45)]">
+            </div>
+          </div>
+        </div>
+        <div id="companion-shadow" class="w-11 sm:w-14 xl:w-20 h-2.5 xl:h-3 -mt-1 rounded-full bg-void/45 blur-[4px]"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- SHARED FLOATING HEADER -->
+    <header id="site-header" data-always-floating="true" class="fixed top-0 inset-x-0 z-50 is-floating">
+      <div id="header-inner" class="max-w-[1200px] mx-auto px-page-margin h-[70px] flex items-center justify-between gap-lg">
+        <a href="index.html" class="flex items-center gap-sm rounded-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" aria-label="APEX QUANTUM 2027 home">
+          <img src="/assets/sia-logo.png" alt="SIA Software Innovations" class="h-10 w-auto object-contain mix-blend-screen">
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-xl" aria-label="Main navigation">
+          <a href="index.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Home</a>
+          <a href="format-prizes.html" class="nav-link font-label text-label-md text-text/80 hover:text-text">Format &amp; Prizes</a>
+          <a href="guidelines.html" class="nav-link is-current font-label text-label-md">Guidelines</a>
+        </nav>
+
+        <div class="flex items-center gap-md">
+          <a href="register.html" data-magnetic="0.16" class="quantum-btn hidden sm:inline-flex items-center justify-center bg-gold text-void font-label text-label-md px-lg py-3 rounded-btn hover:bg-text">
+            <span>Register team</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 bg-surface/85 text-text border border-text/15 rounded-btn">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="lg:hidden max-w-[1200px] mx-auto mt-2 bg-surface/95 backdrop-blur-xl border border-text/15 rounded-panel px-page-margin py-lg shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
+        <nav class="flex flex-col gap-sm" aria-label="Mobile navigation">
+          <a href="index.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Home</a>
+          <a href="format-prizes.html" class="font-label text-label-lg text-text py-3 border-b border-text/10">Format &amp; Prizes</a>
+          <a href="guidelines.html" class="font-label text-label-lg text-gold py-3 border-b border-text/10">Guidelines</a>
+          <a href="register.html" class="quantum-btn mt-3 inline-flex items-center justify-center bg-gold text-void font-label text-label-lg px-lg py-3.5 rounded-btn"><span>Register team</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO -->
+      <section class="relative bg-void pt-44 pb-28 lg:pt-56 lg:pb-36 border-b border-text/10 overflow-hidden">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-lg">
+          <h1 data-fx="hero-title" data-fx-delay="70" data-fx-step="70" class="font-display text-[34px] leading-[1.08] sm:text-[54px] lg:text-display-xl text-text uppercase tracking-tight max-w-5xl">
+            APEX QUANTUM HACKATHON <span class="gold-shimmer">GUIDELINES</span>
+          </h1>
+          <p data-fx="hero-fade" data-fx-delay="320" class="font-body text-body-md sm:text-body-lg text-silver max-w-2xl">
+            Clear rules covering eligibility, squad structure, submissions, judging criteria, prizes, and ownership.
+          </p>
+        </div>
+      </section>
+
+      <!-- CHAPTER 01 -->
+      <section id="sec-01" data-side="left" data-mood="inspect" class="chapter-section bg-void py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-text/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-gold tabular-nums leading-none">01</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Eligibility</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">1.1</span><p class="font-body text-body-lg lg:text-headline-md text-text">Open to students and working professionals.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">1.2</span><p class="font-body text-body-lg lg:text-headline-md text-text">Participants must be at least 16 years old. Those under 18 need written consent from a parent or guardian.<sup class="text-gold ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">1.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">Every member must give a true name, email, phone number and college or company.<sup class="text-gold ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">1.4</span><p class="font-body text-body-lg lg:text-headline-md text-text">Organisers and judges cannot compete.<sup class="text-gold ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 02 -->
+      <section id="sec-02" data-side="right" data-mood="curious" class="chapter-section bg-paper text-void py-24 lg:py-32 border-b border-void/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-start-5 lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-void/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-void tabular-nums leading-none">02</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-void leading-none">Teams</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-void/15">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">2.1</span><p class="font-body text-body-lg lg:text-headline-md text-void">Each team has 3 to 5 members.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">2.2</span><p class="font-body text-body-lg lg:text-headline-md text-void">One member is the team lead and receives all official messages.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">2.3</span><p class="font-body text-body-lg lg:text-headline-md text-void">A person can join only one team.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">2.4</span><p class="font-body text-body-lg lg:text-headline-md text-void">Members can be changed only until registration closes.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 03 -->
+      <section id="sec-03" data-side="left" data-mood="inspect" class="chapter-section bg-surface py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-text/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-qubit tabular-nums leading-none">03</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Registration and fee</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">3.1</span><p class="font-body text-body-lg lg:text-headline-md text-text tabular-nums">Registration closes on 20 January 2027 at 6 PM IST.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">3.2</span><p class="font-body text-body-lg lg:text-headline-md text-text tabular-nums">The fee is ₹299 per member.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">3.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">A team is registered only after full payment is confirmed.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">3.4</span><p class="font-body text-body-lg lg:text-headline-md text-text">Fees are not refunded, except when the organiser cancels the event.<sup class="text-qubit ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 04 -->
+      <section id="sec-04" data-side="right" data-mood="curious" class="chapter-section bg-void py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-start-5 lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-text/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-gold tabular-nums leading-none">04</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Format and schedule</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">4.1</span><p class="font-body text-body-lg lg:text-headline-md text-text tabular-nums">Round 1 is a 24-hour hackathon from 23 January 2027, 5 PM, to 24 January 2027, 5 PM IST.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">4.2</span><p class="font-body text-body-lg lg:text-headline-md text-text">Teams solve one of the official problem statements.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">4.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">The top 10 teams reach the final.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">4.4</span><p class="font-body text-body-lg lg:text-headline-md text-text tabular-nums">The final is an 8-hour round on 2 February 2027 at the SIA office, Medha Towers.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">4.5</span><p class="font-body text-body-lg lg:text-headline-md text-text">Every member of a finalist team should attend the final in person with a photo ID.<sup class="text-gold ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 05 -->
+      <section id="sec-05" data-side="left" data-mood="inspect" class="chapter-section bg-paper text-void py-24 lg:py-32 border-b border-void/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-void/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-void tabular-nums leading-none">05</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-void leading-none">Building your project</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-void/15">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">5.1</span><p class="font-body text-body-lg lg:text-headline-md text-void">Core work must be done during the hackathon. Ideas and study may be prepared earlier.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">5.2</span><p class="font-body text-body-lg lg:text-headline-md text-void">Open-source libraries, quantum SDKs, simulators and AI tools are allowed if you credit them.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">5.3</span><p class="font-body text-body-lg lg:text-headline-md text-void">You must be able to explain every part of your solution.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">5.4</span><p class="font-body text-body-lg lg:text-headline-md text-void">Teams bring their own laptops and chargers.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 06 -->
+      <section id="sec-06" data-side="right" data-mood="inspect" class="chapter-section bg-surface py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-start-5 lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-text/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-qubit tabular-nums leading-none">06</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Submission</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">6.1</span><p class="font-body text-body-lg lg:text-headline-md text-text tabular-nums">Submit before 24 January, 5 PM IST. Late entries are not accepted.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">6.2</span><p class="font-body text-body-lg lg:text-headline-md text-text">Include source code, a short report, and a demo video of up to 3 minutes.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">6.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">Code must run as described in your instructions.<sup class="text-qubit ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 07 -->
+      <section id="sec-07" data-side="left" data-mood="curious" class="chapter-section bg-void py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap items-baseline justify-between gap-md border-b border-text/15 pb-lg">
+              <div class="flex items-baseline gap-lg">
+                <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-gold tabular-nums leading-none">07</span>
+                <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Judging</h2>
+              </div>
+              <span class="font-display text-headline-md text-gold tabular-nums">100 marks</span>
+            </div>
+
+            <div class="w-full h-3.5 rounded-full overflow-hidden flex bg-surface border border-text/15" aria-hidden="true">
+              <div class="bg-gold h-full w-1/4 border-r border-void/40"></div>
+              <div class="bg-qubit h-full w-1/4 border-r border-void/40"></div>
+              <div class="bg-text h-full w-1/4 border-r border-void/40"></div>
+              <div class="bg-gold/65 h-full w-[15%] border-r border-void/40"></div>
+              <div class="bg-qubit/65 h-full w-[10%]"></div>
+            </div>
+
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-6 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">7.1</span><p class="font-body text-body-lg lg:text-headline-md text-text">Problem fit<sup class="text-gold ml-0.5">†</sup></p></div>
+                <span class="font-display text-headline-md text-gold tabular-nums shrink-0">25 marks</span>
+              </div>
+              <div class="rule-entry py-6 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">7.2</span><p class="font-body text-body-lg lg:text-headline-md text-text">Technical quality<sup class="text-qubit ml-0.5">†</sup></p></div>
+                <span class="font-display text-headline-md text-qubit tabular-nums shrink-0">25 marks</span>
+              </div>
+              <div class="rule-entry py-6 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-text tabular-nums w-20 shrink-0">7.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">Use of quantum methods<sup class="text-gold ml-0.5">†</sup></p></div>
+                <span class="font-display text-headline-md text-text tabular-nums shrink-0">25 marks</span>
+              </div>
+              <div class="rule-entry py-6 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">7.4</span><p class="font-body text-body-lg lg:text-headline-md text-text">Innovation and impact<sup class="text-gold ml-0.5">†</sup></p></div>
+                <span class="font-display text-headline-md text-gold tabular-nums shrink-0">15 marks</span>
+              </div>
+              <div class="rule-entry py-6 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">7.5</span><p class="font-body text-body-lg lg:text-headline-md text-text">Presentation and answers<sup class="text-qubit ml-0.5">†</sup></p></div>
+                <span class="font-display text-headline-md text-qubit tabular-nums shrink-0">10 marks</span>
+              </div>
+              <div class="rule-entry py-6 flex items-start gap-lg">
+                <span class="font-display text-headline-md text-silver tabular-nums w-20 shrink-0">7.6</span>
+                <p class="font-body text-body-lg lg:text-headline-md text-silver">A tie is decided by the technical quality score. Judges’ decisions are final.<sup class="text-gold ml-0.5">†</sup></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 08 -->
+      <section id="sec-08" data-side="right" data-mood="celebrate" class="chapter-section bg-paper text-void py-24 lg:py-32 border-b border-void/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-start-5 lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-void/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-void tabular-nums leading-none">08</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-void leading-none">Prizes and certificates</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-void/15">
+              <div class="rule-entry py-7 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">8.1</span><p class="font-body text-body-lg lg:text-headline-md text-void">First prize</p></div>
+                <span class="font-display text-headline-lg text-void tabular-nums shrink-0">₹10,000</span>
+              </div>
+              <div class="rule-entry py-7 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">8.2</span><p class="font-body text-body-lg lg:text-headline-md text-void">Second prize</p></div>
+                <span class="font-display text-headline-lg text-void tabular-nums shrink-0">₹7,000</span>
+              </div>
+              <div class="rule-entry py-7 flex flex-wrap sm:flex-nowrap items-center justify-between gap-sm sm:gap-md">
+                <div class="flex items-start gap-lg min-w-0"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">8.3</span><p class="font-body text-body-lg lg:text-headline-md text-void">Third prize</p></div>
+                <span class="font-display text-headline-lg text-void tabular-nums shrink-0">₹5,000</span>
+              </div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">8.4</span><p class="font-body text-body-lg lg:text-headline-md text-void">Runners-up and finalists receive certificates.</p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-void tabular-nums w-20 shrink-0">8.5</span><p class="font-body text-body-lg lg:text-headline-md text-void">Prizes are paid to the team lead within 30 days, after any applicable tax.<sup class="text-void/70 ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 09 -->
+      <section id="sec-09" data-side="left" data-mood="inspect" class="chapter-section bg-surface py-24 lg:py-32 border-b border-text/10">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-text/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-gold tabular-nums leading-none">09</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Conduct</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">9.1</span><p class="font-body text-body-lg lg:text-headline-md text-text">Treat participants, mentors and staff with respect. Harassment or discrimination leads to removal.<sup class="text-gold ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">9.2</span><p class="font-body text-body-lg lg:text-headline-md text-text">No plagiarism, sharing of solutions between teams, or attacks on event systems.<sup class="text-gold ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">9.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">Follow office safety and security instructions during the final.<sup class="text-gold ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">9.4</span><p class="font-body text-body-lg lg:text-headline-md text-text">Breaking a rule can lead to disqualification without a refund.<sup class="text-gold ml-0.5">†</sup></p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 10 -->
+      <section id="sec-10" data-side="right" data-mood="celebrate" class="chapter-section bg-void py-24 lg:py-32">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <div class="lg:col-start-5 lg:col-span-8 flex flex-col gap-xl">
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-md lg:gap-lg border-b border-text/15 pb-lg">
+              <span data-fx="scramble" data-scramble-on="view" class="font-display text-display-lg lg:text-display-xl text-qubit tabular-nums leading-none">10</span>
+              <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text leading-none">Ownership and privacy</h2>
+            </div>
+            <div class="flex flex-col divide-y divide-text/10">
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">10.1</span><p class="font-body text-body-lg lg:text-headline-md text-text">Teams keep ownership of what they build.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">10.2</span><p class="font-body text-body-lg lg:text-headline-md text-text">SIA may show project names, summaries and team photos to promote the event.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">10.3</span><p class="font-body text-body-lg lg:text-headline-md text-text">Personal details are used only to run the hackathon.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-qubit tabular-nums w-20 shrink-0">10.4</span><p class="font-body text-body-lg lg:text-headline-md text-text">SIA may update dates or rules and will inform registered teams by email.<sup class="text-qubit ml-0.5">†</sup></p></div>
+              <div class="rule-entry py-7 flex items-start gap-lg"><span class="font-display text-headline-md text-gold tabular-nums w-20 shrink-0">10.5</span><p class="font-body text-body-lg lg:text-headline-md text-text min-w-0">Questions: <a href="mailto:info@siasoftwareinnovations.com" class="text-gold underline hover:text-text break-all">info@siasoftwareinnovations.com</a></p></div>
+            </div>
+
+            <div class="flex flex-wrap gap-md pt-md">
+              <a href="format-prizes.html" data-magnetic="0.14" class="quantum-btn inline-flex items-center justify-center bg-surface text-text border border-text/20 font-label text-label-lg px-xl py-4 rounded-btn hover:border-gold hover:text-gold">
+                <span>View format &amp; prizes</span>
+              </a>
+              <a href="register.html" data-magnetic="0.18" class="quantum-btn inline-flex items-center justify-center bg-gold text-void font-label text-label-lg px-xl py-4 rounded-btn hover:bg-text">
+                <span>Register your team</span>
+              </a>
+            </div>
+
+            <p class="font-body text-body-sm text-silver pt-md border-t border-text/10">
+              <sup class="text-gold mr-1">†</sup>Official SIA Software Innovations Private Limited event terms for APEX QUANTUM 2027.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="contact" class="site-footer text-silver overflow-hidden">
+      <div class="footer-aura" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-[1320px] mx-auto px-page-margin pt-20 sm:pt-24 lg:pt-28 pb-10 sm:pb-12">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.75fr)_minmax(0,1.05fr)_minmax(0,1.2fr)] gap-y-12 gap-x-10 lg:gap-x-8 pb-16 sm:pb-20">
+          <div class="sm:col-span-2 lg:col-span-1 flex flex-col gap-5">
+            <a href="index.html" class="inline-flex items-center self-start rounded-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" aria-label="APEX QUANTUM 2027 home">
+              <img src="/assets/sia-logo.png" alt="SIA Software Innovations" class="h-11 w-auto object-contain mix-blend-screen">
+            </a>
+            <div class="flex flex-col gap-2 max-w-sm">
+              <p class="font-label text-label-md text-text">SIA Software Innovations Private Limited</p>
+              <p class="font-body text-[15px] leading-relaxed text-silver/85">
+                Learn quantum, build quantum. A 24-hour problem-statement hackathon culminating in an 8-hour finale.
+              </p>
+            </div>
+            <a href="register.html" class="inline-flex items-center gap-2 self-start font-label text-[15px] text-gold hover:text-text transition-colors group pt-1">
+              <span>Register your team</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+
+          <nav class="flex flex-col gap-4" aria-label="Footer navigation">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Explore</h3>
+            <ul class="flex flex-col gap-3 font-body text-[15px]">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="format-prizes.html" class="footer-link">Format &amp; Prizes</a></li>
+              <li><a href="guidelines.html" class="footer-link is-current">Guidelines</a></li>
+              <li><a href="register.html" class="footer-link">Register team</a></li>
+            </ul>
+          </nav>
+
+          <div class="flex flex-col gap-4">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Key Dates</h3>
+            <ul class="flex flex-col gap-3 font-body text-[15px] tabular-nums">
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Registration closes</span>
+                <span class="text-text font-medium shrink-0">20 Jan, 6 PM</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Round 1 sprint</span>
+                <span class="text-text font-medium shrink-0">23–24 Jan</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
+                <span class="text-silver/75">Grand Finale</span>
+                <span class="text-gold font-medium shrink-0">2 Feb · 8h</span>
+              </li>
+              <li class="flex items-baseline justify-between gap-4">
+                <span class="text-silver/75">Prize pool</span>
+                <span class="text-text font-medium shrink-0">₹22,000</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <h3 class="font-label text-[12px] tracking-[0.18em] uppercase text-muted">Venue &amp; Contact</h3>
+            <div class="flex flex-col gap-3.5 font-body text-[15px]">
+              <div class="flex items-start gap-2.5 text-silver/90">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                <span class="leading-relaxed">Medha Towers, Gannavaram<br>Andhra Pradesh, India</span>
+              </div>
+              <a href="mailto:info@siasoftwareinnovations.com" class="inline-flex items-start gap-2.5 text-silver/90 hover:text-gold transition-colors">
+                <span class="material-symbols-outlined text-[18px] text-qubit shrink-0 mt-0.5" aria-hidden="true">mail</span>
+                <span class="text-[14px] xl:text-[15px] leading-snug [overflow-wrap:anywhere]">info@siasoftwareinnovations.com</span>
+              </a>
+              <p class="text-[14px] text-muted pt-1 leading-relaxed">
+                Open to students, professionals &amp; independent builders.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark-wrap border-t border-text/10 pt-10 sm:pt-12 pb-8 sm:pb-10">
+          <p class="footer-wordmark reveal-card font-display uppercase select-none text-center whitespace-nowrap" aria-label="APEX QUANTUM">
+            APEX QUANTUM
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-text/10 font-body text-[13.5px] text-muted">
+          <p class="tabular-nums">© 2027 SIA Software Innovations Private Limited. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <span class="hidden md:inline text-silver/65">APEX QUANTUM 2027</span>
+            <button type="button" data-scroll-top class="footer-top-btn inline-flex items-center gap-1.5 font-label text-[13.5px] text-silver hover:text-gold cursor-pointer">
+              <span>Back to top</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/motion.js"></script>
+  <script type="module">
+    const chapters = Array.from(document.querySelectorAll('.chapter-section'));
+    const companionAnchor = document.getElementById('companion-anchor');
+    const companionBody = document.getElementById('companion-body');
+    const companionFlip = document.getElementById('companion-flip');
+    const companionTilt = document.getElementById('companion-tilt');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let activeSide = 'left';
+    let activeMood = 'inspect';
+    let lastScrollY = window.scrollY;
+    let isWalking = false;
+    let scrollStopTimer = null;
+    let pointerX = window.innerWidth * 0.5;
+    let pointerY = window.innerHeight * 0.5;
+    let compX = Math.max(40, window.innerWidth - 260);
+    let compY = Math.round(window.innerHeight * 0.45);
+
+    window.addEventListener('pointermove', (e) => {
+      pointerX = e.clientX;
+      pointerY = e.clientY;
+    }, { passive: true });
+
+    const updateCompanion = () => {
+      if (prefersReduced || !companionAnchor) return;
+
+      const dy = window.scrollY - lastScrollY;
+      lastScrollY = window.scrollY;
+
+      let activeSec = chapters[0];
+      const anchorY = window.innerHeight * 0.45;
+      chapters.forEach((sec) => {
+        if (sec.getBoundingClientRect().top <= anchorY) activeSec = sec;
+      });
+      if (activeSec) {
+        activeSide = activeSec.getAttribute('data-side') || 'left';
+        activeMood = activeSec.getAttribute('data-mood') || 'inspect';
+      }
+
+      if (Math.abs(dy) > 0.6 && companionBody) {
+        isWalking = true;
+        companionBody.className = 'state-walking';
+        clearTimeout(scrollStopTimer);
+        scrollStopTimer = setTimeout(() => {
+          isWalking = false;
+          companionBody.className = `state-${activeMood}`;
+        }, 200);
+      } else if (!isWalking && companionBody) {
+        companionBody.className = `state-${activeMood}`;
+      }
+
+      if (companionFlip) {
+        companionFlip.style.transform = activeSide === 'left' ? 'scaleX(-1)' : 'scaleX(1)';
+      }
+
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const isCompact = vw < 1200;
+      let laneX = isCompact
+        ? (activeSide === 'left' ? vw - (vw < 640 ? 84 : 108) : 14)
+        : (activeSide === 'left' ? Math.min(vw - 180, Math.round(vw * 0.78)) : Math.max(48, Math.round(vw * 0.1)));
+      let laneY = isCompact
+        ? Math.max(120, Math.min(vh - (vw < 640 ? 110 : 140), Math.round(vh * 0.76)))
+        : Math.max(140, Math.min(vh - 220, Math.round(vh * 0.44)));
+
+      const dx = laneX + (isCompact ? 32 : 64) - pointerX;
+      const dyP = laneY + (isCompact ? 40 : 80) - pointerY;
+      const dist = Math.hypot(dx, dyP);
+      if (!isCompact && dist < 150 && dist > 1) {
+        const push = 150 - dist;
+        laneX += (dx / dist) * push * 0.5;
+        laneY += (dyP / dist) * push * 0.5;
+      }
+
+      compX += (Math.max(10, Math.min(vw - (isCompact ? 78 : 160), laneX)) - compX) * 0.085;
+      compY += (Math.max(96, Math.min(vh - (isCompact ? 104 : 200), laneY)) - compY) * 0.085;
+      companionAnchor.style.transform = `translate3d(${compX.toFixed(1)}px, ${compY.toFixed(1)}px, 0)`;
+
+      if (companionTilt) {
+        const lookBias = activeSide === 'left' ? -8 : 8;
+        const tiltY = lookBias + Math.max(-10, Math.min(10, ((pointerX - (compX + (isCompact ? 32 : 64))) / vw) * 16));
+        const tiltX = Math.max(-8, Math.min(8, ((compY + (isCompact ? 40 : 80) - pointerY) / vh) * 14));
+        companionTilt.style.transform = `rotateY(${tiltY.toFixed(1)}deg) rotateX(${tiltX.toFixed(1)}deg)`;
+      }
+    };
+
+    const attach = () => window.ApexMotion?.onFrame(updateCompanion);
+    if (window.ApexMotion) attach();
+    else window.addEventListener('DOMContentLoaded', attach);
+  </script>
+</body>
+</html>

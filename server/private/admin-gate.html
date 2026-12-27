@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="csrf-token" content="__CSRF_TOKEN__">
+  <title>Restricted Access — SIA Software Innovations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --void: #05070d;
+      --gold: #e2a857;
+      --qubit: #6e8bff;
+      --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--void);
+      color: #eef1f7;
+      font-family: 'Manrope', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Ambient precision grid */
+    .gate-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(238, 241, 247, 0.032) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(238, 241, 247, 0.032) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 30%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Refractive floating orbs behind frosted glass */
+    .orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(78px);
+      opacity: 0.55;
+      pointer-events: none;
+      z-index: 0;
+      will-change: transform;
+    }
+    .orb-gold {
+      width: 440px;
+      height: 440px;
+      background: radial-gradient(circle, rgba(226, 168, 87, 0.52), rgba(226, 168, 87, 0.08) 65%, transparent);
+      top: -110px;
+      left: 12%;
+      animation: drift-a 16s ease-in-out infinite;
+    }
+    .orb-qubit {
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(110, 139, 255, 0.48), rgba(110, 139, 255, 0.08) 65%, transparent);
+      bottom: -140px;
+      right: 10%;
+      animation: drift-b 19s ease-in-out infinite;
+    }
+    .orb-core {
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(243, 245, 248, 0.12), transparent 70%);
+      top: 42%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation: drift-c 12s ease-in-out infinite;
+    }
+    @keyframes drift-a {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(48px, 38px, 0) scale(1.08); }
+    }
+    @keyframes drift-b {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(-44px, -36px, 0) scale(1.06); }
+    }
+    @keyframes drift-c {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.65; }
+    }
+
+    /* Ultra-refined Frosted Glass Security Card */
+    .glass-vault {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 448px;
+      border-radius: 24px;
+      padding: 40px 34px 32px;
+      background: linear-gradient(
+        155deg,
+        rgba(20, 26, 44, 0.68) 0%,
+        rgba(10, 14, 24, 0.56) 55%,
+        rgba(7, 10, 18, 0.72) 100%
+      );
+      backdrop-filter: blur(28px) saturate(165%);
+      -webkit-backdrop-filter: blur(28px) saturate(165%);
+      border: 1px solid rgba(238, 241, 247, 0.15);
+      box-shadow:
+        0 38px 90px rgba(0, 0, 0, 0.72),
+        0 0 0 1px rgba(226, 168, 87, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18),
+        inset 0 -1px 0 rgba(238, 241, 247, 0.05);
+      overflow: hidden;
+      animation: vault-enter 680ms var(--ease-expo) forwards;
+    }
+    .glass-vault::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(
+        380px circle at var(--gx, 50%) var(--gy, 20%),
+        rgba(226, 168, 87, 0.14),
+        rgba(110, 139, 255, 0.06) 40%,
+        transparent 72%
+      );
+      pointer-events: none;
+      opacity: 0.9;
+    }
+    .glass-vault::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 16%;
+      right: 16%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226, 168, 87, 0.75), rgba(110, 139, 255, 0.55), transparent);
+      pointer-events: none;
+    }
+    @keyframes vault-enter {
+      from { opacity: 0; transform: translate3d(0, 22px, 0) scale(0.975); filter: blur(6px); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+    }
+    .glass-vault.is-shaking {
+      animation: vault-shake 420ms ease-in-out;
+    }
+    @keyframes vault-shake {
+      0%, 100% { transform: translateX(0); }
+      18% { transform: translateX(-8px); }
+      38% { transform: translateX(7px); }
+      58% { transform: translateX(-5px); }
+      78% { transform: translateX(4px); }
+    }
+    .glass-vault.is-unlocking {
+      opacity: 0;
+      transform: scale(1.035);
+      filter: blur(10px);
+      transition: opacity 420ms var(--ease-expo), transform 420ms var(--ease-expo), filter 420ms var(--ease-expo);
+    }
+
+    .logo-halo {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 16px;
+      background: rgba(5, 7, 13, 0.42);
+      border: 1px solid rgba(238, 241, 247, 0.1);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    .vault-input {
+      width: 100%;
+      height: 48px;
+      border-radius: 12px;
+      padding: 0 44px 0 42px;
+      background: rgba(5, 7, 13, 0.56);
+      border: 1px solid rgba(238, 241, 247, 0.14);
+      color: #eef1f7;
+      font-size: 15px;
+      font-family: 'Manrope', sans-serif;
+      transition: border-color 200ms var(--ease-expo), box-shadow 200ms var(--ease-expo), background-color 200ms var(--ease-expo);
+    }
+    .vault-input::placeholder { color: #7a8499; }
+    .vault-input:focus {
+      outline: none;
+      background: rgba(5, 7, 13, 0.78);
+      border-color: rgba(226, 168, 87, 0.8);
+      box-shadow: 0 0 0 3px rgba(226, 168, 87, 0.18), 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .unlock-btn {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      height: 48px;
+      border: 0;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #ecc077 0%, #e2a857 55%, #cf903c 100%);
+      color: #05070d;
+      font-family: 'Manrope', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(226, 168, 87, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 200ms var(--ease-expo), box-shadow 220ms var(--ease-expo), opacity 200ms ease;
+    }
+    .unlock-btn:hover:not(:disabled) {
+      box-shadow: 0 16px 38px rgba(226, 168, 87, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+      transform: translateY(-1px);
+    }
+    .unlock-btn:active:not(:disabled) { transform: scale(0.98); }
+    .unlock-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .unlock-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 22%, rgba(255, 255, 255, 0.45) 50%, transparent 78%);
+      transform: translateX(-120%);
+      transition: transform 640ms var(--ease-expo);
+      pointer-events: none;
+    }
+    .unlock-btn:hover:not(:disabled)::after { transform: translateX(120%); }
+
+    .material-symbols-outlined {
+      font-size: 19px;
+      line-height: 1;
+      vertical-align: middle;
+      user-select: none;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spinner {
+      width: 17px;
+      height: 17px;
+      border-radius: 9999px;
+      border: 2px solid rgba(5, 7, 13, 0.28);
+      border-top-color: #05070d;
+      animation: spin 650ms linear infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb, .glass-vault { animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="gate-grid" aria-hidden="true"></div>
+  <div class="orb orb-gold" aria-hidden="true"></div>
+  <div class="orb orb-qubit" aria-hidden="true"></div>
+  <div class="orb orb-core" aria-hidden="true"></div>
+
+  <main id="vault-card" class="glass-vault" aria-labelledby="vault-heading">
+    <div class="relative z-10 flex flex-col items-center text-center">
+      <div class="logo-halo mb-5">
+        <img src="/assets/sia-logo.png" alt="SIA Software Innovations Private Limited" class="h-12 w-auto object-contain mix-blend-screen">
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-semibold tracking-[0.16em] uppercase text-[#e2a857] mb-3">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#e2a857] shadow-[0_0_8px_#e2a857]" aria-hidden="true"></span>
+        <span>Restricted Access · Console</span>
+      </div>
+
+      <h1 id="vault-heading" style="font-family: 'Unbounded', sans-serif;" class="text-[22px] font-medium tracking-tight text-[#eef1f7]">
+        Admin Control Center
+      </h1>
+      <p class="text-[13.5px] text-[#9aa3b8] mt-1.5 mb-6">
+        APEX QUANTUM 2027 · Authorized SIA operators only
+      </p>
+    </div>
+
+    <div id="setup-warning" hidden class="relative z-10 mb-4 p-3 rounded-xl bg-amber-500/10 border border-amber-400/35 text-amber-200 text-[12.5px] leading-relaxed">
+      Admin credentials are not initialized yet. Run <code class="px-1.5 py-0.5 rounded bg-black/40">npm run admin:setup</code> in the terminal.
+    </div>
+
+    <div id="auth-alert" hidden role="alert" class="relative z-10 mb-4 px-3.5 py-2.5 rounded-xl bg-[#ff897d]/12 border border-[#ff897d]/40 text-[#ffb4ab] text-[13px] flex items-start gap-2.5">
+      <span class="material-symbols-outlined shrink-0 mt-0.5 text-[#ff897d]" aria-hidden="true">shield</span>
+      <span id="auth-alert-text">Invalid operator ID or access password.</span>
+    </div>
+
+    <form id="login-form" novalidate autocomplete="off" class="relative z-10 space-y-4">
+      <div>
+        <label for="operator-id" class="block text-[12.5px] font-semibold text-[#b6bcc8] mb-1.5">Operator ID</label>
+        <div class="relative">
+          <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[#7a8499]" aria-hidden="true">badge</span>
+          <input
+            id="operator-id"
+            name="operatorId"
+            type="text"
+            required
+            autocomplete="username"
+            spellcheck="false"
+            placeholder="SIA-AQ-XXXXXX"
+            class="vault-input"
+          >
+        </div>
+      </div>
+
+      <div>
+        <div class="flex items-center justify-between mb-1.5">
+          <label for="operator-pass" class="block text-[12.5px] font-semibold text-[#b6bcc8]">Access Password</label>
+          <span id="caps-warning" hidden class="text-[11px] font-semibold text-[#e2a857]">Caps Lock is on</span>
+        </div>
+        <div class="relative">
+          <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[#7a8499]" aria-hidden="true">lock</span>
+          <input
+            id="operator-pass"
+            name="password"
+            type="password"
+            required
+            autocomplete="current-password"
+            placeholder="Enter operator password"
+            class="vault-input"
+          >
+          <button
+            id="toggle-pass-btn"
+            type="button"
+            aria-label="Show password"
+            class="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg flex items-center justify-center text-[#8e98ad] hover:text-[#eef1f7] transition-colors"
+          >
+            <span id="toggle-pass-icon" class="material-symbols-outlined" aria-hidden="true">visibility</span>
+          </button>
+        </div>
+      </div>
+
+      <button id="unlock-btn" type="submit" class="unlock-btn mt-2">
+        <span id="unlock-icon" class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+        <span id="unlock-label">Authenticate &amp; Unlock</span>
+      </button>
+    </form>
+
+    <div class="relative z-10 mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-[11.5px] text-[#7f899f]">
+      <span class="inline-flex items-center gap-1.5">
+        <span class="material-symbols-outlined text-[15px] text-[#6e8bff]" aria-hidden="true">encrypted</span>
+        <span>scrypt · HttpOnly Strict · Rate-Limited</span>
+      </span>
+      <span id="lockout-timer" class="tabular-nums text-[#e2a857] font-semibold"></span>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+      const setupReady = '__SETUP_READY__' === 'true';
+      const card = document.getElementById('vault-card');
+      const form = document.getElementById('login-form');
+      const idInput = document.getElementById('operator-id');
+      const passInput = document.getElementById('operator-pass');
+      const togglePassBtn = document.getElementById('toggle-pass-btn');
+      const togglePassIcon = document.getElementById('toggle-pass-icon');
+      const capsWarning = document.getElementById('caps-warning');
+      const alertBox = document.getElementById('auth-alert');
+      const alertText = document.getElementById('auth-alert-text');
+      const unlockBtn = document.getElementById('unlock-btn');
+      const unlockLabel = document.getElementById('unlock-label');
+      const unlockIcon = document.getElementById('unlock-icon');
+      const lockoutTimerEl = document.getElementById('lockout-timer');
+
+      if (!setupReady) {
+        document.getElementById('setup-warning').hidden = false;
+      }
+
+      // Subtle glass specular follow
+      window.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--gx', `${(e.clientX - r.left).toFixed(0)}px`);
+        card.style.setProperty('--gy', `${(e.clientY - r.top).toFixed(0)}px`);
+      }, { passive: true });
+
+      // Password show/hide
+      togglePassBtn.addEventListener('click', () => {
+        const show = passInput.type === 'password';
+        passInput.type = show ? 'text' : 'password';
+        togglePassIcon.textContent = show ? 'visibility_off' : 'visibility';
+        togglePassBtn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+        passInput.focus();
+      });
+
+      // Caps Lock indicator
+      const checkCaps = (e) => {
+        if (typeof e.getModifierState === 'function') {
+          capsWarning.hidden = !e.getModifierState('CapsLock');
+        }
+      };
+      passInput.addEventListener('keydown', checkCaps);
+      passInput.addEventListener('keyup', checkCaps);
+
+      let lockoutInterval = null;
+      function startLockoutCountdown(seconds) {
+        if (lockoutInterval) clearInterval(lockoutInterval);
+        let remaining = Math.max(1, seconds);
+        unlockBtn.disabled = true;
+        const paint = () => {
+          const m = Math.floor(remaining / 60);
+          const s = String(remaining % 60).padStart(2, '0');
+          lockoutTimerEl.textContent = `Locked ${m}:${s}`;
+        };
+        paint();
+        lockoutInterval = setInterval(() => {
+          remaining -= 1;
+          if (remaining <= 0) {
+            clearInterval(lockoutInterval);
+            lockoutTimerEl.textContent = '';
+            unlockBtn.disabled = false;
+            alertBox.hidden = true;
+          } else {
+            paint();
+          }
+        }, 1000);
+      }
+
+      function showError(msg) {
+        alertText.textContent = msg;
+        alertBox.hidden = false;
+        card.classList.remove('is-shaking');
+        void card.offsetWidth;
+        card.classList.add('is-shaking');
+      }
+
+      function setLoading(loading) {
+        unlockBtn.disabled = loading;
+        if (loading) {
+          unlockIcon.outerHTML = '<span id="unlock-icon" class="spinner" aria-hidden="true"></span>';
+          unlockLabel.textContent = 'Verifying…';
+        } else {
+          const sp = document.getElementById('unlock-icon');
+          if (sp) sp.outerHTML = '<span id="unlock-icon" class="material-symbols-outlined" aria-hidden="true">verified_user</span>';
+          unlockLabel.textContent = 'Authenticate & Unlock';
+        }
+      }
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const operatorId = idInput.value.trim();
+        const password = passInput.value;
+        if (!operatorId || !password) {
+          showError('Enter both Operator ID and Access Password.');
+          return;
+        }
+        alertBox.hidden = true;
+        setLoading(true);
+        try {
+          const resp = await fetch('/api/admin/login', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'X-CSRF-Token': csrfToken,
+            },
+            credentials: 'same-origin',
+            body: JSON.stringify({ operatorId, password }),
+          });
+          const data = await resp.json().catch(() => ({}));
+          if (!resp.ok) {
+            setLoading(false);
+            passInput.value = '';
+            passInput.focus();
+            if (resp.status === 429 && data.retryAfterSec) {
+              showError(data.error || 'Too many failed attempts.');
+              startLockoutCountdown(data.retryAfterSec);
+              return;
+            }
+            const suffix = typeof data.remainingAttempts === 'number' && data.remainingAttempts > 0
+              ? ` (${data.remainingAttempts} attempts remaining before lockout)`
+              : '';
+            showError((data.error || 'Authentication failed.') + suffix);
+            return;
+          }
+          // Authenticated — dissolve glass gate smoothly and reload protected route
+          card.classList.add('is-unlocking');
+          setTimeout(() => {
+            window.location.replace(data.redirect || '__ADMIN_ROUTE__');
+          }, 360);
+        } catch {
+          setLoading(false);
+          showError('Network error while contacting security gateway.');
+        }
+      });
+
+      idInput.focus();
+    })();
+  </script>
+</body>
+</html>

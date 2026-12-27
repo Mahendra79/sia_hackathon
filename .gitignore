@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server/admin.secrets.json
+server/data/
+.env
+.env.local
+.env.*.local
+*.log

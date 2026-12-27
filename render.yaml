@@ -3,7 +3,7 @@ services:
     name: apex-quantum-2027
     runtime: node
     region: ohio # same area as the database
-    plan: free # sleeps when idle; switch to a paid plan before opening registrations
+    plan: starter # paid: stays awake, so payment confirmations are not delayed
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /

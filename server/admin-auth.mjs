@@ -24,7 +24,9 @@ import { createEmptyOpsState, loadOpsState, withOpsState } from './store.mjs';
    ============================================================================ */
 
 const DEFAULT_ADMIN_ROUTE = '/sia-ops-console';
-const SECRETS_FILE = path.resolve(import.meta.dirname, 'admin.secrets.json');
+const LOCAL_SECRETS_FILE = path.resolve(import.meta.dirname, 'admin.secrets.json');
+const RENDER_SECRETS_FILE = '/etc/secrets/admin.secrets.json'; // uploaded under Render > Environment > Secret Files
+const SECRETS_FILE = fs.existsSync(RENDER_SECRETS_FILE) ? RENDER_SECRETS_FILE : LOCAL_SECRETS_FILE;
 const GATE_TEMPLATE_PATH = path.resolve(import.meta.dirname, 'private', 'admin-gate.html');
 const CONSOLE_TEMPLATE_PATH = path.resolve(import.meta.dirname, 'private', 'admin-console.html');
 
@@ -153,6 +155,12 @@ function isSecureRequest(req) {
 }
 
 function getClientIp(req) {
+  // On Render every connection comes from its proxy, which passes the visitor's address in a header.
+  // Used only for rate limits: these headers are not proof of identity.
+  if (process.env.RENDER) {
+    const forwarded = req.headers['cf-connecting-ip'] || String(req.headers['x-forwarded-for'] || '').split(',')[0];
+    if (forwarded.trim()) return forwarded.trim().slice(0, 64);
+  }
   return req.socket?.remoteAddress || '127.0.0.1';
 }
 

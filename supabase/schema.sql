@@ -1,7 +1,10 @@
--- APEX QUANTUM 2027: run once in Supabase > SQL Editor > New query > Run.
+-- APEX QUANTUM 2027: created by `npm run check:setup -- --create`.
 -- Safe to run again: it does not delete existing data.
 
-create table if not exists public.registrations (
+-- Own schema, so this website's tables stay separate from everything else in the database.
+create schema if not exists apex;
+
+create table if not exists apex.apex_registrations (
   id                   text primary key,               -- AQ-01, AQ-02, ...
   team_name            text not null,
   leader_name          text not null,
@@ -27,13 +30,12 @@ create table if not exists public.registrations (
 );
 
 -- One row: fee, registration open/closed, problems, schedule, prizes, rules, activity log.
-create table if not exists public.event_settings (
+create table if not exists apex.apex_event_settings (
   id    integer primary key check (id = 1),
   data  jsonb not null default '{}'
 );
 
--- Only the website's server (secret key) may read or write. Public keys get nothing.
-alter table public.registrations  enable row level security;
-alter table public.event_settings enable row level security;
-revoke all on public.registrations, public.event_settings from anon, authenticated;
-grant select, insert, update, delete on public.registrations, public.event_settings to service_role;
+-- Only the website's server (direct database connection) may read or write. Public API keys get nothing.
+alter table apex.apex_registrations  enable row level security;
+alter table apex.apex_event_settings enable row level security;
+revoke all on apex.apex_registrations, apex.apex_event_settings from anon, authenticated;

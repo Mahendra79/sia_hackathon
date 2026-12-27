@@ -2,9 +2,19 @@ import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { createAdminAuthMiddleware, getAdminRoute } from './admin-auth.mjs';
+import { paymentsEnabled } from './payments.mjs';
+import { usingDatabase } from './store.mjs';
 
 const DIST_DIR = path.resolve(import.meta.dirname, '..', 'dist');
 const PORT = Number(process.env.PORT || 4173);
+const ON_RENDER = Boolean(process.env.RENDER);
+
+// Render erases local files on every deploy, and an unpaid sign-up must never look complete there.
+if (ON_RENDER && !(usingDatabase() && paymentsEnabled())) {
+  console.error('Set DATABASE_URL, RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET in Render > Environment.');
+  process.exit(1);
+}
+
 const authMiddleware = createAdminAuthMiddleware();
 
 const MIME = {
@@ -65,6 +75,6 @@ const server = http.createServer((req, res) => {
   authMiddleware(req, res, () => serveStatic(req, res));
 });
 
-server.listen(PORT, '127.0.0.1', () => {
+server.listen(PORT, ON_RENDER ? '0.0.0.0' : '127.0.0.1', () => {
   console.log(`APEX QUANTUM 2027 running at http://localhost:${PORT}/ (admin route protected at ${getAdminRoute()})`);
 });

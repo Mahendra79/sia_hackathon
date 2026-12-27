@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: apex-quantum-2027
+    runtime: node
+    region: ohio # same area as the database
+    plan: free # sleeps when idle; switch to a paid plan before opening registrations
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 24.11.0
+      # Entered in the Render dashboard, never saved in this file:
+      - key: DATABASE_URL
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>APEX QUANTUM 2027 — SIA Software Innovations</title>
-  <meta name="description" content="Learn quantum, build quantum with SIA. A 24-hour problem-statement hackathon, 23 to 24 January 2027, culminating in an 8-hour finale at Medha Towers.">
+  <meta name="description" content="Learn quantum, build quantum with SIA. A 24-hour problem-statement hackathon, Saturday 6 to Sunday 7 February 2027, culminating in an 8-hour finale at Medha Towers.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script src="/tailwind-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -78,7 +78,7 @@
             </h1>
 
             <p data-fx="hero-fade" data-fx-delay="320" class="font-body text-body-md sm:text-body-lg text-silver max-w-2xl">
-              Learn quantum, build quantum with SIA. A 24-hour problem-statement hackathon, 23 to 24 January 2027.
+              Learn quantum, build quantum with SIA. A 24-hour problem-statement hackathon, Saturday 6 to Sunday 7 February 2027.
             </p>
 
             <div data-fx="hero-fade" data-fx-delay="420" class="flex flex-wrap items-center gap-sm sm:gap-md pt-xs sm:pt-sm">
@@ -176,10 +176,10 @@
         <div class="kinetic-marquee-viewport" data-fx="marquee" data-speed="0.72">
           <div class="kinetic-marquee-track">
             <p class="font-display text-headline-lg lg:text-display-lg text-silver select-none pr-16 whitespace-nowrap">
-              Round 1 starts <span class="text-gold">23 January</span> · Round 2 finale on February 2 · <span class="text-text">₹299 per head</span> · Team size 3–5 · Open for anyone · Last date to register 20 January 6 PM · Learn quantum, build quantum with SIA ·
+              Round 1 starts <span class="text-gold">Saturday, 6 February</span> · Round 2 finale on Friday, 12 February · <span class="text-text">₹299 per head</span> · Team size 3–5 · Open for anyone · Last date to register Thursday, 4 February 6 PM · Learn quantum, build quantum with SIA ·
             </p>
             <p class="font-display text-headline-lg lg:text-display-lg text-silver select-none pr-16 whitespace-nowrap" aria-hidden="true">
-              Round 1 starts <span class="text-gold">23 January</span> · Round 2 finale on February 2 · <span class="text-text">₹299 per head</span> · Team size 3–5 · Open for anyone · Last date to register 20 January 6 PM · Learn quantum, build quantum with SIA ·
+              Round 1 starts <span class="text-gold">Saturday, 6 February</span> · Round 2 finale on Friday, 12 February · <span class="text-text">₹299 per head</span> · Team size 3–5 · Open for anyone · Last date to register Thursday, 4 February 6 PM · Learn quantum, build quantum with SIA ·
             </p>
           </div>
         </div>
@@ -198,70 +198,38 @@
         </div>
       </section>
 
-      <!-- 5. QUBIT PLAYGROUND (interactive Bloch sphere + smooth arc transitions) -->
-      <section class="bg-void text-text py-20 sm:py-24 lg:py-32 border-b border-text/10">
+      <!-- 5. BUILD WITH SIA SCRIPT -->
+      <section id="sia-script-section" class="bg-void text-text py-20 sm:py-24 lg:py-32 border-b border-text/10">
         <div class="max-w-[1320px] w-full mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-center">
           <div class="lg:col-span-5 flex flex-col gap-lg">
-            <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">Touch a qubit</h2>
+            <h2 data-fx="split" class="font-headline text-display-lg-mobile lg:text-display-lg text-text">Build your product with SIA Script</h2>
             <p class="reveal-card font-body text-body-lg text-silver">
-              Put it in superposition, then measure it and watch it choose 0 or 1. This is a simulation.
-            </p>
-            <div class="reveal-card flex flex-wrap gap-md pt-sm" style="--rc-delay: 90ms;">
-              <button type="button" id="btn-superposition" class="quantum-btn px-lg py-3 rounded-btn bg-surface border border-text/15 text-text font-label text-label-md hover:border-gold cursor-pointer"><span>Superposition</span></button>
-              <button type="button" id="btn-measure" class="quantum-btn px-lg py-3 rounded-btn bg-gold text-void font-label text-label-md hover:bg-text cursor-pointer"><span>Measure</span></button>
-              <button type="button" id="btn-reset" class="quantum-btn px-lg py-3 rounded-btn bg-transparent border border-text/15 text-silver hover:text-text font-label text-label-md cursor-pointer"><span>Reset</span></button>
-            </div>
-            <p id="qubit-readout" class="reveal-card font-body text-body-md text-silver tabular-nums" style="--rc-delay: 140ms;">
-              State: |0⟩ — probability of 0 is 100%, probability of 1 is 0%.
+              This is a hands-on challenge. Every team must create its own working product using SIA Script during the 24-hour Round 1 sprint.
             </p>
           </div>
-
-          <div class="lg:col-span-7 flex flex-col gap-lg reveal-card" style="--rc-delay: 120ms;">
-            <div data-spotlight class="bg-surface border border-text/10 rounded-panel p-xl flex flex-col items-center gap-lg shadow-[0_28px_70px_rgba(0,0,0,0.45)]">
-              <svg viewBox="0 0 360 320" class="w-full max-w-[360px]" role="img" aria-label="Interactive Bloch sphere simulation">
-                <defs>
-                  <radialGradient id="bloch-halo" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stop-color="#E2A857" stop-opacity="0.7"></stop>
-                    <stop offset="100%" stop-color="#E2A857" stop-opacity="0"></stop>
-                  </radialGradient>
-                </defs>
-                <circle cx="180" cy="160" r="115" fill="none" stroke="#6E8BFF" stroke-opacity="0.35" stroke-width="1.25"></circle>
-                <ellipse cx="180" cy="160" rx="115" ry="34" fill="none" stroke="#6E8BFF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4"></ellipse>
-                <ellipse cx="180" cy="160" rx="45" ry="115" fill="none" stroke="#6E8BFF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 5"></ellipse>
-                <line x1="180" y1="30" x2="180" y2="290" stroke="#EEF1F7" stroke-opacity="0.2" stroke-width="1"></line>
-                <line x1="50" y1="160" x2="310" y2="160" stroke="#EEF1F7" stroke-opacity="0.2" stroke-width="1"></line>
-                <g id="bloch-arm" style="transform-origin: 180px 160px; transform: rotate(0deg); transition: transform 620ms cubic-bezier(0.16, 1, 0.3, 1);">
-                  <line x1="180" y1="160" x2="180" y2="45" stroke="#E2A857" stroke-width="2.6" stroke-linecap="round"></line>
-                  <circle cx="180" cy="45" r="20" fill="url(#bloch-halo)"></circle>
-                  <circle cx="180" cy="45" r="7" fill="#E2A857" stroke="#EEF1F7" stroke-width="1.5"></circle>
-                </g>
-                <circle cx="180" cy="160" r="3.5" fill="#EEF1F7"></circle>
-                <text x="180" y="20" text-anchor="middle" fill="#EEF1F7" font-family="Manrope, sans-serif" font-size="14" font-weight="600">|0⟩</text>
-                <text x="180" y="310" text-anchor="middle" fill="#B6BCC8" font-family="Manrope, sans-serif" font-size="14" font-weight="600">|1⟩</text>
-              </svg>
-
-              <div class="w-full grid grid-cols-2 gap-lg pt-md border-t border-text/10 tabular-nums">
-                <div class="flex flex-col gap-xs">
-                  <div class="flex justify-between font-body text-body-sm">
-                    <span class="text-text">State 0</span>
-                    <span id="prob-0-pct" class="text-gold">100%</span>
-                  </div>
-                  <div class="w-full h-2 bg-void rounded-btn overflow-hidden">
-                    <div id="prob-0-bar" class="h-full bg-gold transition-[width] duration-500 ease-out" style="width: 100%;"></div>
-                  </div>
-                </div>
-                <div class="flex flex-col gap-xs">
-                  <div class="flex justify-between font-body text-body-sm">
-                    <span class="text-text">State 1</span>
-                    <span id="prob-1-pct" class="text-qubit">0%</span>
-                  </div>
-                  <div class="w-full h-2 bg-void rounded-btn overflow-hidden">
-                    <div id="prob-1-bar" class="h-full bg-qubit transition-[width] duration-500 ease-out" style="width: 0%;"></div>
-                  </div>
-                </div>
+          <ol class="lg:col-span-7 flex flex-col gap-md">
+            <li data-spotlight class="reveal-card bg-surface border border-text/10 rounded-panel p-lg sm:p-xl flex items-start gap-lg" style="--rc-delay: 90ms;">
+              <span class="material-symbols-outlined text-gold text-[30px] shrink-0" aria-hidden="true">lightbulb</span>
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-headline-md text-text">Pick a problem</h3>
+                <p class="font-body text-body-md text-silver">Choose one of the official problem statements released at the Round 1 kickoff.</p>
               </div>
-            </div>
-          </div>
+            </li>
+            <li data-spotlight class="reveal-card bg-surface border border-text/10 rounded-panel p-lg sm:p-xl flex items-start gap-lg" style="--rc-delay: 180ms;">
+              <span class="material-symbols-outlined text-gold text-[30px] shrink-0" aria-hidden="true">code</span>
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-headline-md text-text">Build with SIA Script</h3>
+                <p class="font-body text-body-md text-silver">Work as a team to turn your idea into a working product, written in SIA Script.</p>
+              </div>
+            </li>
+            <li data-spotlight class="reveal-card bg-surface border border-text/10 rounded-panel p-lg sm:p-xl flex items-start gap-lg" style="--rc-delay: 270ms;">
+              <span class="material-symbols-outlined text-gold text-[30px] shrink-0" aria-hidden="true">rocket_launch</span>
+              <div class="flex flex-col gap-xs">
+                <h3 class="font-headline text-headline-md text-text">Submit and demo</h3>
+                <p class="font-body text-body-md text-silver">Submit your product before the Round 1 deadline. The top 10 teams present theirs live at the finale.</p>
+              </div>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -337,7 +305,7 @@
                   <span class="font-label text-[13px] sm:text-label-md text-qubit uppercase tracking-wider">Registration closes</span>
                   <span data-fx="scramble" data-scramble-on="hover" class="font-display text-label-md sm:text-label-lg text-text/85 bg-surface border border-text/15 px-2.5 sm:px-3 py-1 rounded-btn tabular-nums">01</span>
                 </div>
-                <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-text tabular-nums">20 Jan, 6 PM</h3>
+                <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-text tabular-nums">Thu 4 Feb, 6 PM</h3>
                 <p class="font-body text-[15px] sm:text-body-md text-silver leading-relaxed">Form a team of 3 to 5 members at ₹299 per person before the registration window locks.</p>
                 <div class="pt-sm border-t border-text/10 flex items-center justify-between gap-2 font-label text-[13px] sm:text-label-md text-silver">
                   <span>Squad size: 3–5</span>
@@ -352,7 +320,7 @@
                     <span class="font-label text-[13px] sm:text-label-md text-qubit uppercase tracking-wider">Round 1 begins</span>
                     <span data-fx="scramble" data-scramble-on="hover" class="font-display text-label-md sm:text-label-lg text-text/85 bg-surface border border-text/15 px-2.5 sm:px-3 py-1 rounded-btn tabular-nums">02</span>
                   </div>
-                  <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-text tabular-nums">23 Jan, 5 PM</h3>
+                  <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-text tabular-nums">Sat 6 Feb, 5 PM</h3>
                   <p class="font-body text-[15px] sm:text-body-md text-silver leading-relaxed">Hackathon starts. Official problem statements go live for 24 continuous hours of building.</p>
                   <div class="pt-sm border-t border-text/10 flex items-center justify-between gap-2 font-label text-[13px] sm:text-label-md text-silver">
                     <span>24-hour sprint</span>
@@ -367,7 +335,7 @@
                   <span class="font-label text-[13px] sm:text-label-md text-silver uppercase tracking-wider">Shortlist</span>
                   <span data-fx="scramble" data-scramble-on="hover" class="font-display text-label-md sm:text-label-lg text-text/85 bg-surface border border-text/15 px-2.5 sm:px-3 py-1 rounded-btn tabular-nums">03</span>
                 </div>
-                <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-text tabular-nums">24 Jan, 5 PM</h3>
+                <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-text tabular-nums">Sun 7 Feb, 5 PM</h3>
                 <p class="font-body text-[15px] sm:text-body-md text-silver leading-relaxed">Submissions close and the top 10 finalist squads are shortlisted for the in-office finale.</p>
                 <div class="pt-sm border-t border-text/10 flex items-center justify-between gap-2 font-label text-[13px] sm:text-label-md text-silver">
                   <span>Evaluation lock</span>
@@ -382,7 +350,7 @@
                     <span class="font-label text-[13px] sm:text-label-md text-gold uppercase tracking-wider">Grand Finale</span>
                     <span data-fx="scramble" data-scramble-on="hover" class="font-display text-label-md sm:text-label-lg text-void bg-gold px-2.5 sm:px-3 py-1 rounded-btn tabular-nums">04</span>
                   </div>
-                  <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-gold tabular-nums">2 Feb, 8 Hours</h3>
+                  <h3 class="font-headline text-[22px] leading-tight sm:text-display-lg-mobile text-gold tabular-nums">Fri 12 Feb, 8 Hours</h3>
                   <p class="font-body text-[15px] sm:text-body-md text-silver leading-relaxed">In-office finale at SIA Software Innovations, Medha Towers. Live demos and prize ceremony.</p>
                   <div class="pt-sm border-t border-gold/20 flex items-center justify-between gap-2 font-label text-[13px] sm:text-label-md text-silver">
                     <span>Medha Towers</span>
@@ -489,14 +457,14 @@
                 <span class="font-label text-label-lg text-text">Who can participate in APEX QUANTUM 2027?</span>
                 <span class="material-symbols-outlined text-silver group-open:text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
               </summary>
-              <p class="pt-md font-body text-body-md text-silver">College students, working professionals, and independent builders from any background interested in quantum computing. Cross-college and mixed-experience teams are welcome.</p>
+              <p class="pt-md font-body text-body-md text-silver">College students and independent builders from any background interested in quantum computing. Cross-college and mixed-experience teams are welcome.</p>
             </details>
             <details class="group border-b border-text/10 py-lg">
               <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
                 <span class="font-label text-label-lg text-text">What is the team size and registration fee?</span>
                 <span class="material-symbols-outlined text-silver group-open:text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
               </summary>
-              <p class="pt-md font-body text-body-md text-silver tabular-nums">Teams must have 3 to 5 members. The entry fee is ₹299 per person (₹897 for a team of 3, ₹1,196 for 4, and ₹1,495 for 5). Registration closes on 20 January 2027 at 6:00 PM IST.</p>
+              <p class="pt-md font-body text-body-md text-silver tabular-nums">Teams must have 3 to 5 members. The entry fee is ₹299 per person (₹897 for a team of 3, ₹1,196 for 4, and ₹1,495 for 5). Registration closes on Thursday, 4 February 2027 at 6:00 PM IST.</p>
             </details>
             <details class="group border-b border-text/10 py-lg">
               <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
@@ -510,21 +478,21 @@
                 <span class="font-label text-label-lg text-text">How does the two-round hackathon format work?</span>
                 <span class="material-symbols-outlined text-silver group-open:text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
               </summary>
-              <p class="pt-md font-body text-body-md text-silver">Round 1 is a 24-hour continuous build starting 23 January at 5:00 PM and ending 24 January at 5:00 PM. Judges evaluate all submissions and shortlist the Top 10 teams for the Round 2 Grand Finale.</p>
+              <p class="pt-md font-body text-body-md text-silver">Round 1 is a 24-hour continuous build starting Saturday, 6 February at 5:00 PM and ending Sunday, 7 February at 5:00 PM. Judges evaluate all submissions and shortlist the Top 10 teams for the Round 2 Grand Finale.</p>
             </details>
             <details class="group border-b border-text/10 py-lg">
               <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
                 <span class="font-label text-label-lg text-text">Where and when is the final round held?</span>
                 <span class="material-symbols-outlined text-silver group-open:text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
               </summary>
-              <p class="pt-md font-body text-body-md text-silver">The Top 10 finalist teams meet on 2 February 2027 for an 8-hour in-office finale at the SIA Software Innovations office, Medha Towers, Gannavaram.</p>
+              <p class="pt-md font-body text-body-md text-silver">The Top 10 finalist teams meet on Friday, 12 February 2027 for an 8-hour in-office finale at the SIA Software Innovations office, Medha Towers, Gannavaram.</p>
             </details>
             <details class="group border-b border-text/10 py-lg">
               <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
                 <span class="font-label text-label-lg text-text">When are the problem statements released?</span>
                 <span class="material-symbols-outlined text-silver group-open:text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
               </summary>
-              <p class="pt-md font-body text-body-md text-silver">Official problem statements unlock at the Round 1 kickoff on 23 January 2027 at 5:00 PM IST so every squad starts on equal footing.</p>
+              <p class="pt-md font-body text-body-md text-silver">Official problem statements unlock at the Round 1 kickoff on Saturday, 6 February 2027 at 5:00 PM IST so every squad starts on equal footing.</p>
             </details>
             <details class="group border-b border-text/10 py-lg">
               <summary class="flex items-center justify-between gap-md cursor-pointer list-none min-h-[44px]">
@@ -538,7 +506,7 @@
                 <span class="font-label text-label-lg text-text">What happens right after we register?</span>
                 <span class="material-symbols-outlined text-silver group-open:text-gold group-open:rotate-45 transition-transform duration-200 shrink-0" aria-hidden="true">add</span>
               </summary>
-              <p class="pt-md font-body text-body-md text-silver">Your team captain receives confirmation and onboarding instructions, followed by Round 1 submission guidelines and quantum starter resources before kickoff on 23 January.</p>
+              <p class="pt-md font-body text-body-md text-silver">Your team captain receives confirmation and onboarding instructions, followed by Round 1 submission guidelines and quantum starter resources before kickoff on Saturday, 6 February.</p>
             </details>
           </div>
         </div>
@@ -555,7 +523,7 @@
         <div class="absolute inset-0 bg-gradient-to-t from-void via-void/55 to-void/80 pointer-events-none"></div>
         <div class="relative z-10 max-w-[1320px] w-full mx-auto px-page-margin flex flex-col items-start gap-xl">
           <h2 data-fx="split" class="font-headline text-display-lg-mobile sm:text-[52px] lg:text-display-xl text-text max-w-4xl">
-            Your team’s journey starts from <span class="gold-shimmer">23rd Jan</span>
+            Your team’s journey starts from <span class="gold-shimmer">Saturday, 6 February</span>
           </h2>
           <a href="register.html" data-magnetic="0.2" class="quantum-btn inline-flex items-center justify-center gap-2.5 bg-gold text-void font-label text-label-lg px-xl py-4 rounded-btn hover:bg-text shadow-[0_14px_40px_rgba(226,168,87,0.3)]">
             <span>Register team</span>
@@ -602,15 +570,15 @@
             <ul class="flex flex-col gap-3 font-body text-[15px] tabular-nums">
               <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
                 <span class="text-silver/75">Registration closes</span>
-                <span class="text-text font-medium shrink-0">20 Jan, 6 PM</span>
+                <span class="text-text font-medium shrink-0">Thu 4 Feb, 6 PM</span>
               </li>
               <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
                 <span class="text-silver/75">Round 1 sprint</span>
-                <span class="text-text font-medium shrink-0">23–24 Jan</span>
+                <span class="text-text font-medium shrink-0">Sat 6 – Sun 7 Feb</span>
               </li>
               <li class="flex items-baseline justify-between gap-4 border-b border-text/10 pb-2.5">
                 <span class="text-silver/75">Grand Finale</span>
-                <span class="text-gold font-medium shrink-0">2 Feb · 8h</span>
+                <span class="text-gold font-medium shrink-0">Fri 12 Feb · 8h</span>
               </li>
               <li class="flex items-baseline justify-between gap-4">
                 <span class="text-silver/75">Prize pool</span>
@@ -727,7 +695,7 @@
     }
 
     // 2. Live IST Split-Flap Flip-Clock Countdown
-    const target = new Date('2027-01-23T17:00:00+05:30').getTime();
+    const target = new Date('2027-02-06T17:00:00+05:30').getTime();
     function updateFlipCard(id, nextDigit, immediate) {
       const card = document.getElementById(id);
       if (!card) return;
@@ -779,44 +747,6 @@
     tick(true);
     setInterval(() => tick(false), 1000);
 
-    // 3. Interactive Qubit Bloch Sphere (smooth rotational transition)
-    const arm = document.getElementById('bloch-arm');
-    const readout = document.getElementById('qubit-readout');
-    const p0Pct = document.getElementById('prob-0-pct');
-    const p1Pct = document.getElementById('prob-1-pct');
-    const p0Bar = document.getElementById('prob-0-bar');
-    const p1Bar = document.getElementById('prob-1-bar');
-    let state = '0';
-
-    function renderQubit(mode) {
-      state = mode;
-      let deg = 0, p0 = 100, p1 = 0;
-      let msg = 'State: |0⟩ — probability of 0 is 100%, probability of 1 is 0%.';
-      if (mode === 'super') {
-        deg = 90; p0 = 50; p1 = 50;
-        msg = 'State: |+⟩ superposition — equal 50% probability of measuring 0 or 1.';
-      } else if (mode === '1') {
-        deg = 180; p0 = 0; p1 = 100;
-        msg = 'State: |1⟩ — collapsed to 1 with 100% probability.';
-      } else if (mode === '0-collapsed') {
-        deg = 0; p0 = 100; p1 = 0;
-        msg = 'State: |0⟩ — collapsed to 0 with 100% probability.';
-      }
-      if (arm) arm.style.transform = `rotate(${deg}deg)`;
-      if (p0Pct) p0Pct.textContent = `${p0}%`;
-      if (p1Pct) p1Pct.textContent = `${p1}%`;
-      if (p0Bar) p0Bar.style.width = `${p0}%`;
-      if (p1Bar) p1Bar.style.width = `${p1}%`;
-      if (readout) readout.textContent = msg;
-    }
-
-    document.getElementById('btn-superposition')?.addEventListener('click', () => renderQubit('super'));
-    document.getElementById('btn-reset')?.addEventListener('click', () => renderQubit('0'));
-    document.getElementById('btn-measure')?.addEventListener('click', () => {
-      if (state === 'super') renderQubit(Math.random() < 0.5 ? '0-collapsed' : '1');
-      else renderQubit(state === '1' ? '1' : '0-collapsed');
-    });
-
     // 4. Timeline Scroll & Cursor-Focused Ski Line (binary-search SVG Y mapping + smooth 3D mascot)
     const timelineSec = document.getElementById('timeline-section');
     const timelineStage = document.getElementById('timeline-stage');
@@ -825,7 +755,11 @@
     const qubitOrb = document.getElementById('timeline-qubit-orb');
     const skier = document.getElementById('timeline-skier');
     const skierTilt = document.getElementById('timeline-skier-tilt');
+    // The mascot is mirrored when it turns; a second image keeps its SIA logo readable.
+    const FLIPPED_MASCOT = '/assets/quantum-mascot-flipped.png';
+    new Image().src = FLIPPED_MASCOT;
     const skierFlip = document.getElementById('timeline-skier-flip');
+    const skierImg = skierFlip?.querySelector('img');
 
     if (timelineSec && spiralPath && qubitOrb && typeof spiralPath.getTotalLength === 'function') {
       const totalLen = spiralPath.getTotalLength();
@@ -916,6 +850,8 @@
             }
             if (skierFlip) {
               skierFlip.style.transform = `scaleX(${facing})`;
+              const mascotSrc = facing < 0 ? FLIPPED_MASCOT : '/assets/quantum-mascot.png';
+              if (skierImg.getAttribute('src') !== mascotSrc) skierImg.setAttribute('src', mascotSrc);
             }
           }
         }

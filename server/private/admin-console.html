@@ -126,7 +126,7 @@
             Open
           </span>
         </div>
-        <p class="text-xs text-muted leading-relaxed">Closes 20 Jan 2027 · 6:00 PM IST</p>
+        <p class="text-xs text-muted leading-relaxed">Closes Thu 4 Feb 2027 · 6:00 PM IST</p>
       </div>
 
       <button id="btn-logout-sidebar" type="button" class="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-btn border border-error/35 bg-error/10 hover:bg-error/20 text-body-sm font-semibold text-error transition-colors cursor-pointer">
@@ -231,7 +231,7 @@
             </div>
             <div>
               <div id="kpi-countdown-days" class="font-display text-headline-lg text-text tabular-nums">--d</div>
-              <div class="text-body-sm text-silver mt-1">23 Jan 2027 · 5:00 PM IST</div>
+              <div class="text-body-sm text-silver mt-1">Sat 6 Feb 2027 · 5:00 PM IST</div>
             </div>
           </div>
         </div>
@@ -814,7 +814,7 @@
         document.getElementById('nav-finalists-count').textContent = `${finalistsCount}/10`;
         document.getElementById('shortlist-counter').textContent = finalistsCount;
 
-        const kickoff = new Date('2027-01-23T17:00:00+05:30').getTime();
+        const kickoff = new Date('2027-02-06T17:00:00+05:30').getTime();
         const diffDays = Math.max(0, Math.ceil((kickoff - Date.now()) / 86400000));
         document.getElementById('kpi-countdown-days').textContent = `${diffDays}d`;
 
@@ -1210,7 +1210,7 @@
       document.getElementById('btn-add-schedule').addEventListener('click', () => {
         const label = window.prompt('Milestone title:');
         if (!label) return;
-        const date = window.prompt('Date / time (e.g., 23 Jan 2027 · 5:00 PM IST):');
+        const date = window.prompt('Date / time (e.g., Sat 6 Feb 2027 · 5:00 PM IST):');
         if (!date) return;
         const detail = window.prompt('Short detail (optional):') || '';
         mutate({ action: 'addSchedule', label, date, detail }, 'Milestone added');
